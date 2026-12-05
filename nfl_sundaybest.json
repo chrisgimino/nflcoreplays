@@ -1,6 +1,6 @@
 {
  "title": "NFL Sunday Best",
- "updated": "2026-12-05T10:27",
+ "updated": "2026-12-05T11:08",
  "slate_ids": {
   "draftkings": "157298",
   "fanduel": "137393"
@@ -25,11 +25,10 @@
      "team": "DET",
      "opp": "ATL",
      "schedule_id": "206693",
-     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -72,7 +71,8 @@
       }
      ],
      "num_experts": 2,
-     "notes": "Projects as QB3 at a QB7 tier against a weak Atlanta pass defense indoors in the slate's highest game total."
+     "rank": 1,
+     "notes": "Top-three projected QB priced outside the top six, playing in a dome with the slate's highest total against a weak defense."
     },
     {
      "player_id": "328331",
@@ -82,11 +82,10 @@
      "team": "BUF",
      "opp": "NEP",
      "schedule_id": "206703",
-     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -133,7 +132,8 @@
       }
      ],
      "num_experts": 2,
-     "notes": "Draws a struggling Patriots secondary allowing the 2nd-most WR yards recently."
+     "rank": 2,
+     "notes": "Draws a Patriots secondary allowing the 2nd-most WR yards over the last 4 weeks; usage has outpaced his box scores."
     },
     {
      "player_id": "6228325",
@@ -143,11 +143,10 @@
      "team": "PHI",
      "opp": "ARI",
      "schedule_id": "206700",
-     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 4,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -182,7 +181,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Projects as QB8 despite a QB15 salary rank, offering starter-level passing volume as a slight favorite."
+     "rank": 3,
+     "notes": "Projects as QB8 while priced at QB15, giving him a clear role-to-salary edge as a favourite against Arizona."
     },
     {
      "player_id": "11633",
@@ -192,17 +192,16 @@
      "team": "ATL",
      "opp": "DET",
      "schedule_id": "206693",
-     "rank": 4,
      "dk_rank": 4,
      "fd_rank": null,
-     "dk_slot": null,
+     "dk_slot": "CASH",
      "fd_slot": null,
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": true,
-     "saver_fd": true,
+     "saver_fd": false,
      "injury": null,
      "dk": {
       "salary": 4000,
@@ -231,7 +230,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Projects as QB14 despite a QB21 salary rank, with underdog script Likely pushing up pass volume against Detroit."
+     "rank": 4,
+     "notes": "Projects as QB14 while priced at QB21, with underdog pass volume Likely needed in a high-total matchup against Detroit."
     },
     {
      "player_id": "1844276",
@@ -241,11 +241,10 @@
      "team": "GBP",
      "opp": "NOS",
      "schedule_id": "206695",
-     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 3,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -280,7 +279,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Projects ahead of his QB8 salary tier as a favorite, though pass volume has dipped to 31.5 attempts per game recently."
+     "rank": 5,
+     "notes": "Pass attempts have dipped to 31.5 per game recently, though his role still outpaces his QB8 salary."
     },
     {
      "player_id": "3492223",
@@ -290,11 +290,10 @@
      "team": "SFO",
      "opp": "NYG",
      "schedule_id": "206699",
-     "rank": 6,
      "dk_rank": 6,
      "fd_rank": 6,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "GPP",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -329,7 +328,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Projects near the top of the position as a favorite, though 22.8 recent points per game outran 12.0-point usage."
+     "rank": 6,
+     "notes": "Recent scoring has run well ahead of his 12.0 points in underlying usage as a favorite against New York."
     },
     {
      "player_id": "1844126",
@@ -339,13 +339,12 @@
      "team": "CIN",
      "opp": "CLE",
      "schedule_id": "206698",
-     "rank": 7,
      "dk_rank": null,
      "fd_rank": 7,
      "dk_slot": null,
-     "fd_slot": null,
+     "fd_slot": "GPP",
      "slot": "GPP",
-     "site_only": null,
+     "site_only": "FD",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
@@ -378,7 +377,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Recent 25.4-point scoring has outpaced 15.9-point usage, creating regression risk in a divisional matchup."
+     "rank": 7,
+     "notes": "Priced as QB1 while running ahead of his 15.9 points in underlying usage in a divisional matchup."
     },
     {
      "player_id": "6228653",
@@ -388,11 +388,10 @@
      "team": "WAS",
      "opp": "TEN",
      "schedule_id": "206696",
-     "rank": 8,
      "dk_rank": 7,
      "fd_rank": 5,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "CASH",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -439,7 +438,8 @@
       }
      ],
      "num_experts": 2,
-     "notes": "Faces a Tennessee defense allowing the most WR yards recently and the 3rd-most QB fantasy points, boosting rushing upside."
+     "rank": 8,
+     "notes": "Faces a Tennessee defense allowing the most WR yards recently and struggling to contain QB rushing."
     },
     {
      "player_id": "6228291",
@@ -449,11 +449,10 @@
      "team": "NYG",
      "opp": "SFO",
      "schedule_id": "206699",
-     "rank": 9,
      "dk_rank": 8,
      "fd_rank": 8,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "GPP",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -488,7 +487,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Pass volume has climbed to 28.8 attempts per game recently from 23.4 on the season, with underdog script ahead."
+     "rank": 9,
+     "notes": "Pass volume has climbed to 28.8 attempts per game recently as a road underdog against San Francisco."
     }
    ]
   },
@@ -503,11 +503,10 @@
      "team": "TBB",
      "opp": "LAC",
      "schedule_id": "206694",
-     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": true,
@@ -556,7 +555,8 @@
       }
      ],
      "num_experts": 4,
-     "notes": "Handles 85% of Tampa Bay's inside-the-10 carries against a Chargers run defense beaten repeatedly on the ground."
+     "rank": 1,
+     "notes": "Handles 85% of carries inside the 10 against a Chargers run defense vulnerable to power rushing."
     },
     {
      "player_id": "4687730",
@@ -566,11 +566,10 @@
      "team": "DET",
      "opp": "ATL",
      "schedule_id": "206693",
-     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": true,
@@ -614,7 +613,8 @@
       }
      ],
      "num_experts": 3,
-     "notes": "Commands 94% of inside-the-10 carries and draws an Atlanta front allowing the most RB rushing yards recently."
+     "rank": 2,
+     "notes": "Owns 94% of inside-the-10 carries against an Atlanta front allowing the most RB rushing yards."
     },
     {
      "player_id": "4687512",
@@ -624,11 +624,10 @@
      "team": "ATL",
      "opp": "DET",
      "schedule_id": "206693",
-     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -665,7 +664,8 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "notes": "Handles 60% of Atlanta's inside-the-10 carries, giving him steady goal-line equity even as an underdog in Detroit."
+     "rank": 3,
+     "notes": "Commands 60% of Atlanta's carries inside the 10 in a high-total home matchup with Detroit."
     },
     {
      "player_id": "982203",
@@ -675,11 +675,10 @@
      "team": "NYG",
      "opp": "SFO",
      "schedule_id": "206699",
-     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 7,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "GPP",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -714,7 +713,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Projects as RB15 despite a RB37 salary rank."
+     "rank": 4,
+     "notes": ""
     },
     {
      "player_id": "982431",
@@ -724,11 +724,10 @@
      "team": "TEN",
      "opp": "WAS",
      "schedule_id": "206696",
-     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 4,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -765,7 +764,8 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "notes": "Snap share is up to 82% recently with 5.0 targets per game, cementing a heavy dual-threat role against Washington."
+     "rank": 5,
+     "notes": "Snap share has jumped to 82% alongside 5.0 targets per game in a tight matchup with Washington."
     },
     {
      "player_id": "8217247",
@@ -775,16 +775,15 @@
      "team": "LAC",
      "opp": "TBB",
      "schedule_id": "206694",
-     "rank": 6,
      "dk_rank": null,
      "fd_rank": 6,
      "dk_slot": null,
-     "fd_slot": null,
+     "fd_slot": "GPP",
      "slot": "GPP",
-     "site_only": null,
+     "site_only": "FD",
      "core_dk": false,
      "core_fd": false,
-     "saver_dk": true,
+     "saver_dk": false,
      "saver_fd": true,
      "injury": null,
      "dk": {
@@ -814,7 +813,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Handles 67% of inside-the-10 carries, though Tampa Bay has allowed the fewest RB targets over the past month."
+     "rank": 6,
+     "notes": "Holds 67% of inside-the-10 carries, though Tampa Bay allows the fewest RB targets recently."
     },
     {
      "player_id": "36994",
@@ -824,13 +824,12 @@
      "team": "SFO",
      "opp": "NYG",
      "schedule_id": "206699",
-     "rank": 7,
      "dk_rank": 6,
      "fd_rank": null,
-     "dk_slot": null,
+     "dk_slot": "GPP",
      "fd_slot": null,
      "slot": "GPP",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
@@ -863,7 +862,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Owns 75% of inside-the-10 carries as a home favorite, though recent scoring has outrun his underlying opportunity."
+     "rank": 7,
+     "notes": "Handles 75% of goal-line carries as a favorite, though New York limits RB receiving targets."
     },
     {
      "player_id": "3492222",
@@ -873,16 +873,15 @@
      "team": "MIN",
      "opp": "CAR",
      "schedule_id": "206702",
-     "rank": 8,
      "dk_rank": null,
      "fd_rank": 8,
      "dk_slot": null,
-     "fd_slot": null,
+     "fd_slot": "GPP",
      "slot": "GPP",
-     "site_only": null,
+     "site_only": "FD",
      "core_dk": false,
      "core_fd": false,
-     "saver_dk": true,
+     "saver_dk": false,
      "saver_fd": true,
      "injury": null,
      "dk": {
@@ -912,7 +911,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Faces a Carolina defense allowing the 3rd-most RB rushing yards and 3rd-most RB targets this season as a favorite."
+     "rank": 8,
+     "notes": "Faces a Carolina defense allowing the 3rd-most rushing yards and 3rd-most targets to RBs."
     },
     {
      "player_id": "12283371",
@@ -922,11 +922,10 @@
      "team": "DEN",
      "opp": "MIA",
      "schedule_id": "206701",
-     "rank": 9,
      "dk_rank": 7,
      "fd_rank": 5,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "CASH",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -963,7 +962,8 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "notes": "Snap share is up to 74% and carry share to 61% recently, positioning him for heavy rushing script against Miami."
+     "rank": 9,
+     "notes": "Carry share is up to 61% alongside 6.0 targets per game as a heavy favorite against Miami."
     },
     {
      "player_id": "3491576",
@@ -973,13 +973,12 @@
      "team": "BUF",
      "opp": "NEP",
      "schedule_id": "206703",
-     "rank": 10,
      "dk_rank": 8,
      "fd_rank": null,
-     "dk_slot": null,
+     "dk_slot": "GPP",
      "fd_slot": null,
      "slot": "GPP",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
@@ -1019,7 +1018,8 @@
       }
      ],
      "num_experts": 1,
-     "notes": "Controls 69% of inside-the-10 carries while handling heavy recent rush volume as a home divisional favorite."
+     "rank": 10,
+     "notes": "Topped 100 yards recently while handling 69% of Buffalo's goal-line carries in a divisional spot."
     }
    ]
   },
@@ -1034,11 +1034,10 @@
      "team": "ATL",
      "opp": "DET",
      "schedule_id": "206693",
-     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": true,
@@ -1077,7 +1076,8 @@
      ],
      "expert_blurbs": [],
      "num_experts": 3,
-     "notes": "Projects as WR5 at a WR10 salary rank, positioned for elevated pass volume as an underdog in Detroit."
+     "rank": 1,
+     "notes": "Projects as WR5 at a WR10 salary in an underdog script Likely to drive extra pass targets against Detroit."
     },
     {
      "player_id": "328733",
@@ -1087,11 +1087,10 @@
      "team": "BUF",
      "opp": "NEP",
      "schedule_id": "206703",
-     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1143,7 +1142,8 @@
       }
      ],
      "num_experts": 3,
-     "notes": "Draws a Patriots secondary allowing the 2nd-most WR yards while commanding 27% of Buffalo's red-zone targets."
+     "rank": 2,
+     "notes": "Commands 27% of red-zone targets against a Patriots secondary allowing the 2nd-most WR yards."
     },
     {
      "player_id": "2861659",
@@ -1153,11 +1153,10 @@
      "team": "DET",
      "opp": "ATL",
      "schedule_id": "206693",
-     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1192,7 +1191,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Recent scoring has outpaced his 13.2-point usage, and Atlanta has allowed the 3rd-fewest WR targets recently."
+     "rank": 3,
+     "notes": "Recent scoring has outpaced his 13.2 expected PPR points, facing an Atlanta defense stingy to WRs."
     },
     {
      "player_id": "982261",
@@ -1202,11 +1202,10 @@
      "team": "JAC",
      "opp": "CHI",
      "schedule_id": "206697",
-     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 4,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1241,7 +1240,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Draws 31% of Jacksonville's red-zone targets and his 15.3-point underlying usage has outrun recent box scores."
+     "rank": 4,
+     "notes": "Usage has been worth 15.3 PPR points a game while commanding 31% of Jacksonville's red-zone targets."
     },
     {
      "player_id": "1844306",
@@ -1251,11 +1251,10 @@
      "team": "MIN",
      "opp": "CAR",
      "schedule_id": "206702",
-     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 5,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1290,7 +1289,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Target share climbed to 35% recently, and his 19.9-point underlying usage points to positive scoring regression."
+     "rank": 5,
+     "notes": "Target share has climbed to 35% recently with usage worth 19.9 PPR points per game, lagging box scores."
     },
     {
      "player_id": "2861551",
@@ -1300,11 +1300,10 @@
      "team": "CIN",
      "opp": "CLE",
      "schedule_id": "206698",
-     "rank": 6,
      "dk_rank": 6,
      "fd_rank": 6,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "GPP",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1339,7 +1338,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Target share has climbed to 31% with air-yards share at 49% recently on nearly every-down route participation."
+     "rank": 6,
+     "notes": "Air-yards share has jumped to 49% alongside a 31% target share in a divisional matchup with Cleveland."
     },
     {
      "player_id": "3491515",
@@ -1349,11 +1349,10 @@
      "team": "GBP",
      "opp": "NOS",
      "schedule_id": "206695",
-     "rank": 7,
      "dk_rank": 7,
      "fd_rank": 7,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "GPP",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1388,7 +1387,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Recent 17.6-point scoring has outrun 11.8-point usage ahead of a Saints defense allowing the fewest WR targets."
+     "rank": 7,
+     "notes": "Recent scoring has outpaced his 11.8 expected points, and New Orleans allows the fewest WR targets."
     },
     {
      "player_id": "3491483",
@@ -1398,16 +1398,15 @@
      "team": "DET",
      "opp": "ATL",
      "schedule_id": "206693",
-     "rank": 8,
      "dk_rank": null,
      "fd_rank": 8,
      "dk_slot": null,
-     "fd_slot": null,
+     "fd_slot": "GPP",
      "slot": "GPP",
-     "site_only": null,
+     "site_only": "FD",
      "core_dk": false,
      "core_fd": false,
-     "saver_dk": true,
+     "saver_dk": false,
      "saver_fd": true,
      "injury": null,
      "dk": {
@@ -1449,7 +1448,8 @@
       }
      ],
      "num_experts": 2,
-     "notes": "Matches Amon-Ra St. Brown in downfield air yards on an 18% target share against an Atlanta secondary vulnerable deep."
+     "rank": 8,
+     "notes": "Draws a Falcons secondary vulnerable downfield, where he has 921 air yards on an 18% target share."
     },
     {
      "player_id": "8216948",
@@ -1459,17 +1459,16 @@
      "team": "CAR",
      "opp": "MIN",
      "schedule_id": "206702",
-     "rank": 9,
      "dk_rank": 8,
      "fd_rank": null,
-     "dk_slot": null,
+     "dk_slot": "GPP",
      "fd_slot": null,
      "slot": "GPP",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
-     "saver_fd": true,
+     "saver_fd": false,
      "injury": null,
      "dk": {
       "salary": 6400,
@@ -1505,7 +1504,8 @@
       }
      ],
      "num_experts": 1,
-     "notes": "Projects right in line with his salary tier as a road underdog against Minnesota, needing catch-up pass volume."
+     "rank": 9,
+     "notes": "Carries a WR11 salary and role as a road underdog Likely forced into heavier passing script."
     }
    ]
   },
@@ -1520,11 +1520,10 @@
      "team": "ARI",
      "opp": "PHI",
      "schedule_id": "206700",
-     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 2,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1559,7 +1558,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Target share is up to 34% recently, though Philadelphia has allowed the fewest TE targets in the league this season."
+     "rank": 1,
+     "notes": "Target share has climbed to 34% recently, offsetting a Philadelphia defense allowing the fewest TE targets."
     },
     {
      "player_id": "972605",
@@ -1569,11 +1569,10 @@
      "team": "MIN",
      "opp": "CAR",
      "schedule_id": "206702",
-     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 3,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1611,7 +1610,8 @@
      ],
      "expert_blurbs": [],
      "num_experts": 2,
-     "notes": "Commands 26% of Minnesota's red-zone targets recently while projecting slightly ahead of his TE5 salary rank."
+     "rank": 2,
+     "notes": "Commands 26% of Minnesota's recent red-zone targets as a home favorite against Carolina."
     },
     {
      "player_id": "4687728",
@@ -1621,13 +1621,12 @@
      "team": "DET",
      "opp": "ATL",
      "schedule_id": "206693",
-     "rank": 3,
      "dk_rank": 3,
      "fd_rank": null,
-     "dk_slot": null,
+     "dk_slot": "CASH",
      "fd_slot": null,
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
@@ -1660,7 +1659,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Projects as TE5 at a TE7 salary tier in Detroit's offense, though Atlanta has allowed the fewest TE targets recently."
+     "rank": 3,
+     "notes": "Projects as TE5 at a TE7 salary, offsetting a matchup where Atlanta allowed the fewest TE targets recently."
     },
     {
      "player_id": "12274488",
@@ -1670,16 +1670,15 @@
      "team": "CHI",
      "opp": "JAC",
      "schedule_id": "206697",
-     "rank": 4,
      "dk_rank": null,
      "fd_rank": 4,
      "dk_slot": null,
-     "fd_slot": null,
+     "fd_slot": "CASH",
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "FD",
      "core_dk": false,
      "core_fd": false,
-     "saver_dk": true,
+     "saver_dk": false,
      "saver_fd": true,
      "injury": null,
      "dk": {
@@ -1709,7 +1708,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Snap share has risen to 55% from 38%, though Jacksonville has allowed the fewest TE receiving yards this season."
+     "rank": 4,
+     "notes": "Snap share has risen to 55% recently, though Jacksonville allows the fewest TE receiving yards."
     },
     {
      "player_id": "3491355",
@@ -1719,13 +1719,12 @@
      "team": "NYG",
      "opp": "SFO",
      "schedule_id": "206699",
-     "rank": 5,
      "dk_rank": null,
      "fd_rank": 5,
      "dk_slot": null,
-     "fd_slot": null,
+     "fd_slot": "CASH",
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "FD",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
@@ -1758,7 +1757,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Commands 29% of red-zone targets recently, though his overall target share has dipped to 18% from the season norm."
+     "rank": 5,
+     "notes": "Holds 29% of red-zone targets recently, though his overall target share has dipped to 18%."
     },
     {
      "player_id": "2862126",
@@ -1768,13 +1768,12 @@
      "team": "ATL",
      "opp": "DET",
      "schedule_id": "206693",
-     "rank": 6,
      "dk_rank": 4,
      "fd_rank": null,
-     "dk_slot": null,
+     "dk_slot": "CASH",
      "fd_slot": null,
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": true,
@@ -1814,7 +1813,8 @@
       }
      ],
      "num_experts": 1,
-     "notes": "Draws a Detroit defense allowing the most TE targets this season while projecting as TE8 at a TE10 salary tier."
+     "rank": 6,
+     "notes": "Detroit has allowed the most TE targets this season, though it has limited yards recently."
     },
     {
      "player_id": "37069",
@@ -1824,11 +1824,10 @@
      "team": "SFO",
      "opp": "NYG",
      "schedule_id": "206699",
-     "rank": 7,
      "dk_rank": 5,
      "fd_rank": 1,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1863,7 +1862,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Commands 31% of San Francisco's red-zone targets recently, giving him strong touchdown equity as a home favorite."
+     "rank": 7,
+     "notes": "Draws 31% of San Francisco's red-zone targets recently as a heavy home favorite against New York."
     },
     {
      "player_id": "3491778",
@@ -1873,11 +1873,10 @@
      "team": "WAS",
      "opp": "TEN",
      "schedule_id": "206696",
-     "rank": 8,
      "dk_rank": 6,
      "fd_rank": 6,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "GPP",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1914,7 +1913,8 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "notes": "Projects as TE6 at a TE9 salary rank, giving him top-half TE volume upside as a favorite against Tennessee."
+     "rank": 8,
+     "notes": "Projects as TE6 while priced at TE9, offering a slight role-to-salary edge as a favourite against Tennessee."
     },
     {
      "player_id": "4687755",
@@ -1924,11 +1924,10 @@
      "team": "GBP",
      "opp": "NOS",
      "schedule_id": "206695",
-     "rank": 9,
      "dk_rank": 7,
      "fd_rank": 7,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "GPP",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1963,7 +1962,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Projects slightly behind his TE6 salary rank, leaning on touchdown efficiency as a home favorite against New Orleans."
+     "rank": 9,
+     "notes": "Projects as TE7 at a TE6 salary, leaning on touchdown equity in a Green Bay offense favoured against New Orleans."
     },
     {
      "player_id": "4687560",
@@ -1973,11 +1973,10 @@
      "team": "BUF",
      "opp": "NEP",
      "schedule_id": "206703",
-     "rank": 10,
      "dk_rank": 8,
      "fd_rank": 8,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "GPP",
+     "fd_slot": "GPP",
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -2012,7 +2011,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "notes": "Snap share has fallen to 48% from 60%, and New England has allowed the fewest TE receiving yards recently."
+     "rank": 10,
+     "notes": "Snap share has dropped to 48% recently against a Patriots defense allowing the fewest TE yards."
     }
    ]
   },
@@ -2027,11 +2027,10 @@
      "team": "DEN",
      "opp": "MIA",
      "schedule_id": "206701",
-     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -2066,6 +2065,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
+     "rank": 1,
      "notes": "Defense Ranked by Projections and Ownership"
     },
     {
@@ -2076,11 +2076,10 @@
      "team": "CIN",
      "opp": "CLE",
      "schedule_id": "206698",
-     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": null,
-     "fd_slot": null,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -2115,6 +2114,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
+     "rank": 2,
      "notes": "Defense Ranked by Projections and Ownership"
     },
     {
@@ -2125,13 +2125,12 @@
      "team": "SFO",
      "opp": "NYG",
      "schedule_id": "206699",
-     "rank": 3,
      "dk_rank": null,
      "fd_rank": 3,
      "dk_slot": null,
-     "fd_slot": null,
+     "fd_slot": "CASH",
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "FD",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
@@ -2164,6 +2163,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
+     "rank": 3,
      "notes": "Defense Ranked by Projections and Ownership"
     },
     {
@@ -2174,13 +2174,12 @@
      "team": "GBP",
      "opp": "NOS",
      "schedule_id": "206695",
-     "rank": 4,
      "dk_rank": 3,
      "fd_rank": null,
-     "dk_slot": null,
+     "dk_slot": "CASH",
      "fd_slot": null,
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": false,
@@ -2213,6 +2212,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
+     "rank": 4,
      "notes": "Defense Ranked by Projections and Ownership"
     }
    ]
@@ -4200,12 +4200,6 @@
  ],
  "games": [
   {
-   "fav": "LAR",
-   "dog": "KCC",
-   "spread": 1.5,
-   "total": 43.5
-  },
-  {
    "fav": "DET",
    "dog": "ATL",
    "spread": 6.5,
@@ -4270,18 +4264,6 @@
    "dog": "NEP",
    "spread": 8.5,
    "total": 44.5
-  },
-  {
-   "fav": "HOU",
-   "dog": "PIT",
-   "spread": 1.5,
-   "total": 36.5
-  },
-  {
-   "fav": "SEA",
-   "dog": "DAL",
-   "spread": 6.5,
-   "total": 51.5
   }
  ]
 }
