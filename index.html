@@ -255,6 +255,18 @@ table.t { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 
 @keyframes pill { 50% { background: var(--accent); color: #fff } }
 .t .nm { min-width: 240px; max-width: 300px }
 .t thead tr.band th.dk, .t thead tr.band th.fd { text-align: center }
+/* NFL DFS tools & resources (same set and order as the Core Plays tools block, NFL links) */
+.tools { margin: 0 0 14px; padding: 10px; background: var(--panel2); border: 1px solid var(--rule); border-radius: 12px }
+.tools .lead { font-size: 13px; color: var(--muted); margin: 0 2px 8px }
+.tools .grid { display: flex; flex-wrap: wrap; gap: 8px }
+.tools a { flex: 1 1 140px; display: block; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 9px 12px; text-decoration: none; color: var(--title) }
+.tools a b { display: block; font-size: 14px; line-height: 1.3; color: var(--title) }
+.tools a span { display: block; font-size: 12.5px; line-height: 1.35; color: var(--muted) }
+.tools a:hover { border-color: var(--accent) }
+.tools a.hero { flex: 1 1 100%; display: flex; align-items: center; gap: 12px; background: #05153f; border: 0; border-left: 4px solid #e27539; padding: 10px 14px }
+.tools a.hero .ic { flex: 0 0 38px; height: 38px; border-radius: 8px; background: #e27539; color: #fff; font: 800 16px/38px Menlo, Consolas, monospace; text-align: center }
+.tools a.hero b { color: #fff; font-size: 16px } .tools a.hero .tx span { color: #c9d2e3; font-size: 13px }
+.tools a.hero .go { margin-left: auto; font-weight: 800; white-space: nowrap; color: #e27539 }
 </style>
 <script>
 (function () { var t = null; try { t = localStorage.getItem("plTheme"); } catch (e) {}
@@ -271,6 +283,19 @@ table.t { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 
 </div></header>
 
 <div class="wrap">
+  <section class="tools" aria-label="NFL DFS tools and resources">
+    <div class="lead">Everything for this week&#39;s slate, one click away.</div>
+    <div class="grid">
+      <a class="hero" href="https://rotogrinders.com/nfl/dfs-terminal" target="_blank" rel="noopener"><span class="ic">&gt;_</span><span class="tx"><b>NFL DFS Terminal</b><span>Projections, SimLabs sims, the optimizer and ownership in one place</span></span><span class="go">Open Terminal &rarr;</span></a>
+      <a href="https://rotogrinders.com/picklabs-sims/nfl" target="_blank" rel="noopener"><b>PickLabs Sims</b><span>Every game simmed, with props and betting edges</span></a>
+      <a href="https://rotogrinders.com/lineups/nfl" target="_blank" rel="noopener"><b>NFL Starting Lineups</b><span>Projected and confirmed starters</span></a>
+      <a href="https://rotogrinders.com/grids/nfl-dfs-injury-report-analysis-from-the-situation-room-3102500" target="_blank" rel="noopener"><b>NFL Injury Report</b><span>News and analysis from the Situation Room</span></a>
+      <a href="https://rotogrinders.com/projected-stats/nfl" target="_blank" rel="noopener"><b>NFL DFS Projections ($)</b><span>Our projections for every player</span></a>
+      <a href="https://rotogrinders.com/nfl/dfs-terminal?tab=simlabs" target="_blank" rel="noopener"><b>NFL DFS Sims ($)</b><span>SimLabs contest simulations in DFS Terminal</span></a>
+      <a href="https://rotogrinders.com/discord" target="_blank" rel="noopener"><b>RotoGrinders Discord</b><span>Questions about the slate? Find the NFL channel</span></a>
+    </div>
+  </section>
+
   <section class="board" id="board" aria-label="This week's Core Plays">
     <svg class="floor" viewBox="0 0 120 40" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
