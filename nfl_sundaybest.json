@@ -1,6 +1,6 @@
 {
  "title": "NFL Sunday Best",
- "updated": "2026-12-13T10:28",
+ "updated": "2026-12-13T11:08",
  "slate_ids": {
   "draftkings": "157848",
   "fanduel": "137707"
@@ -38,24 +38,24 @@
      "injury": null,
      "dk": {
       "salary": 6600,
-      "fpts": 22.56,
+      "fpts": 22.57,
       "ppd": 3.42,
       "ceil": 32.7,
       "floor": 13.8,
       "opto": 15.2,
-      "pown": 20.9,
+      "pown": 18.6,
       "grade": 1.892,
-      "gpp_grade": 1.093,
+      "gpp_grade": 1.094,
       "injury": null
      },
      "fd": {
       "salary": 7700,
-      "fpts": 22.34,
+      "fpts": 22.35,
       "ppd": 2.9,
       "ceil": 32.4,
-      "floor": 13.7,
+      "floor": 13.6,
       "opto": 22.9,
-      "pown": 22.7,
+      "pown": 24.3,
       "grade": 2.123,
       "gpp_grade": 1.222,
       "injury": null
@@ -67,7 +67,7 @@
      "expert_blurbs": [],
      "num_experts": 2,
      "rank": 1,
-     "notes": "Projects as the top QB at a fourth-ranked salary against a defense allowing the most WR yards over the last four weeks."
+     "notes": "Faces a Tennessee pass defense allowing the most WR yards over the last four weeks and projects as the top QB."
     },
     {
      "player_id": "37022",
@@ -90,33 +90,33 @@
      "injury": null,
      "dk": {
       "salary": 6100,
-      "fpts": 20.35,
-      "ppd": 3.34,
+      "fpts": 20.42,
+      "ppd": 3.35,
       "ceil": 30.0,
-      "floor": 12.7,
+      "floor": 12.8,
       "opto": 9.4,
-      "pown": 14.3,
-      "grade": 1.104,
-      "gpp_grade": 0.639,
+      "pown": 13.0,
+      "grade": 1.122,
+      "gpp_grade": 0.636,
       "injury": null
      },
      "fd": {
       "salary": 8500,
-      "fpts": 20.15,
-      "ppd": 2.37,
+      "fpts": 20.22,
+      "ppd": 2.38,
       "ceil": 29.7,
       "floor": 12.6,
       "opto": 3.7,
-      "pown": 10.3,
-      "grade": 0.613,
-      "gpp_grade": 0.494,
+      "pown": 10.1,
+      "grade": 0.628,
+      "gpp_grade": 0.493,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 2,
-     "notes": "Recent scoring has outpaced his 14.6 expected points, though he projects well above his seventh-ranked QB salary."
+     "notes": "Projects ahead of his seventh-ranked QB salary as a home favorite, though recent scoring has outpaced his pass usage."
     },
     {
      "player_id": "8217535",
@@ -141,24 +141,24 @@
       "salary": 6000,
       "fpts": 18.55,
       "ppd": 3.09,
-      "ceil": 28.1,
+      "ceil": 28.2,
       "floor": 11.1,
       "opto": 13.1,
-      "pown": 7.0,
+      "pown": 9.4,
       "grade": 0.964,
-      "gpp_grade": 0.696,
+      "gpp_grade": 0.674,
       "injury": null
      },
      "fd": {
       "salary": 7000,
-      "fpts": 18.25,
+      "fpts": 18.26,
       "ppd": 2.61,
-      "ceil": 27.6,
+      "ceil": 27.8,
       "floor": 10.9,
       "opto": 15.2,
-      "pown": 6.4,
-      "grade": 1.071,
-      "gpp_grade": 0.833,
+      "pown": 8.7,
+      "grade": 1.072,
+      "gpp_grade": 0.814,
       "injury": null
      },
      "experts": [
@@ -173,7 +173,7 @@
      ],
      "num_experts": 2,
      "rank": 3,
-     "notes": "Faces a Detroit pass defense that has allowed four 300-yard passers this season, setting up continued passing success."
+     "notes": "Detroit has allowed 300-yard passers four times this season, giving Ward strong pass-volume upside as an underdog."
     },
     {
      "player_id": "1844126",
@@ -196,26 +196,26 @@
      "injury": null,
      "dk": {
       "salary": 6900,
-      "fpts": 20.8,
-      "ppd": 3.01,
-      "ceil": 30.4,
+      "fpts": 20.83,
+      "ppd": 3.02,
+      "ceil": 30.6,
       "floor": 12.9,
       "opto": 3.3,
-      "pown": 3.8,
-      "grade": 0.654,
-      "gpp_grade": 0.557,
+      "pown": 4.3,
+      "grade": 0.662,
+      "gpp_grade": 0.569,
       "injury": null
      },
      "fd": {
       "salary": 8200,
-      "fpts": 20.61,
-      "ppd": 2.51,
-      "ceil": 30.1,
+      "fpts": 20.64,
+      "ppd": 2.52,
+      "ceil": 30.3,
       "floor": 12.8,
       "opto": 5.2,
-      "pown": 3.6,
-      "grade": 0.871,
-      "gpp_grade": 0.777,
+      "pown": 3.9,
+      "grade": 0.877,
+      "gpp_grade": 0.789,
       "injury": null
      },
      "experts": [],
@@ -227,7 +227,7 @@
      ],
      "num_experts": 0,
      "rank": 4,
-     "notes": "Bounce-back spot for pass volume after three down outings in a tight matchup between two efficient offenses."
+     "notes": "After three quiet outings, a tight game script against a fellow high-powered offense should force heavy pass volume."
     },
     {
      "player_id": "3492223",
@@ -250,33 +250,33 @@
      "injury": null,
      "dk": {
       "salary": 7000,
-      "fpts": 20.53,
+      "fpts": 20.52,
       "ppd": 2.93,
-      "ceil": 30.4,
+      "ceil": 30.3,
       "floor": 12.6,
       "opto": 1.4,
-      "pown": 3.9,
-      "grade": 0.457,
-      "gpp_grade": 0.515,
+      "pown": 3.4,
+      "grade": 0.454,
+      "gpp_grade": 0.508,
       "injury": null
      },
      "fd": {
       "salary": 8400,
-      "fpts": 20.33,
+      "fpts": 20.32,
       "ppd": 2.42,
-      "ceil": 30.1,
+      "ceil": 30.0,
       "floor": 12.5,
       "opto": 3.6,
-      "pown": 4.3,
-      "grade": 0.669,
-      "gpp_grade": 0.649,
+      "pown": 5.2,
+      "grade": 0.665,
+      "gpp_grade": 0.621,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 5,
-     "notes": "Averaging 27.1 points recently on 13.8 expected points from usage while carrying the highest QB salary."
+     "notes": "Home favorite projected third at QB, though his recent fantasy scoring has outpaced his underlying pass volume."
     },
     {
      "player_id": "4687580",
@@ -299,33 +299,33 @@
      "injury": null,
      "dk": {
       "salary": 5900,
-      "fpts": 18.38,
-      "ppd": 3.12,
+      "fpts": 18.36,
+      "ppd": 3.11,
       "ceil": 28.1,
       "floor": 10.9,
       "opto": 8.5,
-      "pown": 7.1,
-      "grade": 0.589,
-      "gpp_grade": 0.427,
+      "pown": 9.5,
+      "grade": 0.583,
+      "gpp_grade": 0.382,
       "injury": null
      },
      "fd": {
       "salary": 7200,
-      "fpts": 18.12,
-      "ppd": 2.52,
+      "fpts": 18.1,
+      "ppd": 2.51,
       "ceil": 27.7,
       "floor": 10.7,
       "opto": 8.4,
-      "pown": 7.0,
-      "grade": 0.584,
-      "gpp_grade": 0.485,
+      "pown": 6.7,
+      "grade": 0.579,
+      "gpp_grade": 0.482,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 6,
-     "notes": "Pass volume has dipped to 31.8 attempts recently from 36.2 on the season, though he plays at home as a division favorite."
+     "notes": "Pass attempts have dipped to 31.8 per game over the last four weeks, though he draws a home division game as a favorite."
     },
     {
      "player_id": "6227816",
@@ -348,33 +348,33 @@
      "injury": null,
      "dk": {
       "salary": 6800,
-      "fpts": 18.65,
+      "fpts": 18.63,
       "ppd": 2.74,
       "ceil": 28.1,
-      "floor": 11.4,
+      "floor": 11.3,
       "opto": 1.8,
-      "pown": 2.8,
-      "grade": 0.024,
-      "gpp_grade": 0.221,
+      "pown": 2.7,
+      "grade": 0.019,
+      "gpp_grade": 0.223,
       "injury": null
      },
      "fd": {
       "salary": 7800,
-      "fpts": 18.5,
+      "fpts": 18.49,
       "ppd": 2.37,
       "ceil": 27.9,
-      "floor": 11.3,
+      "floor": 11.2,
       "opto": 4.2,
-      "pown": 5.5,
-      "grade": 0.387,
-      "gpp_grade": 0.415,
+      "pown": 4.0,
+      "grade": 0.384,
+      "gpp_grade": 0.436,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 7,
-     "notes": "Chicago's 28.0 implied total as a heavy favourite supports passing touchdown volume, even at QB3 pricing."
+     "notes": "Projects sixth at QB while priced third at the position, though a wide favorite script could cap second-half pass volume."
     },
     {
      "player_id": "4687775",
@@ -402,21 +402,21 @@
       "ceil": 28.8,
       "floor": 12.3,
       "opto": 5.5,
-      "pown": 4.0,
-      "grade": 0.639,
-      "gpp_grade": 0.517,
+      "pown": 4.4,
+      "grade": 0.638,
+      "gpp_grade": 0.51,
       "injury": null
      },
      "fd": {
       "salary": 7900,
-      "fpts": 19.43,
+      "fpts": 19.44,
       "ppd": 2.46,
       "ceil": 28.4,
       "floor": 12.2,
       "opto": 6.1,
-      "pown": 4.1,
-      "grade": 0.706,
-      "gpp_grade": 0.615,
+      "pown": 3.7,
+      "grade": 0.708,
+      "gpp_grade": 0.62,
       "injury": null
      },
      "experts": [
@@ -430,7 +430,7 @@
      ],
      "num_experts": 1,
      "rank": 8,
-     "notes": "Has 14 touchdown passes recently and faces a Washington defense allowing the third-most passing yards."
+     "notes": "Attempts 35-plus passes regularly for a pass-heavy offense against a Washington defense allowing the third-most passing yards."
     },
     {
      "player_id": "1849725",
@@ -453,26 +453,26 @@
      "injury": null,
      "dk": {
       "salary": 5000,
-      "fpts": 16.78,
-      "ppd": 3.36,
-      "ceil": 25.9,
+      "fpts": 16.77,
+      "ppd": 3.35,
+      "ceil": 26.0,
       "floor": 9.8,
       "opto": 6.0,
-      "pown": 7.1,
-      "grade": 0.409,
-      "gpp_grade": 0.539,
+      "pown": 5.5,
+      "grade": 0.407,
+      "gpp_grade": 0.576,
       "injury": null
      },
      "fd": {
       "salary": 6900,
-      "fpts": 16.61,
+      "fpts": 16.6,
       "ppd": 2.41,
-      "ceil": 25.6,
+      "ceil": 25.7,
       "floor": 9.7,
       "opto": 2.9,
-      "pown": 4.8,
-      "grade": 0.138,
-      "gpp_grade": 0.409,
+      "pown": 5.3,
+      "grade": 0.135,
+      "gpp_grade": 0.414,
       "injury": null
      },
      "experts": [
@@ -486,7 +486,7 @@
      ],
      "num_experts": 1,
      "rank": 9,
-     "notes": "Healthy with his receivers under a New play-caller against a Raiders pass defense ranking fifth-worst in EPA per play."
+     "notes": "Healthy again with a New play-caller, he faces a Raiders defense ranking fifth-worst in pass EPA and outplays his QB20 price."
     },
     {
      "player_id": "12274736",
@@ -514,9 +514,9 @@
       "ceil": 26.0,
       "floor": 10.5,
       "opto": 4.1,
-      "pown": 2.7,
+      "pown": 2.2,
       "grade": 0.463,
-      "gpp_grade": 0.524,
+      "gpp_grade": 0.529,
       "injury": null
      },
      "fd": {
@@ -524,11 +524,11 @@
       "fpts": 17.24,
       "ppd": 2.61,
       "ceil": 25.6,
-      "floor": 10.4,
+      "floor": 10.3,
       "opto": 3.4,
-      "pown": 2.4,
+      "pown": 2.6,
       "grade": 0.311,
-      "gpp_grade": 0.386,
+      "gpp_grade": 0.382,
       "injury": null
      },
      "experts": [
@@ -542,7 +542,7 @@
      ],
      "num_experts": 1,
      "rank": 10,
-     "notes": "Projects as a top-10 QB while priced near QB18, backed by strong play-calling in his easiest pass defense matchup yet."
+     "notes": "Gets his easiest matchup to date under a strong play-caller, projecting tenth at QB despite his QB18 salary."
     },
     {
      "player_id": "35493",
@@ -565,26 +565,26 @@
      "injury": null,
      "dk": {
       "salary": 4800,
-      "fpts": 16.36,
-      "ppd": 3.41,
+      "fpts": 16.34,
+      "ppd": 3.4,
       "ceil": 25.1,
       "floor": 9.7,
       "opto": 11.0,
-      "pown": 2.7,
-      "grade": 0.588,
-      "gpp_grade": 0.52,
+      "pown": 2.9,
+      "grade": 0.583,
+      "gpp_grade": 0.509,
       "injury": null
      },
      "fd": {
       "salary": 6800,
-      "fpts": 16.15,
-      "ppd": 2.38,
+      "fpts": 16.13,
+      "ppd": 2.37,
       "ceil": 24.8,
-      "floor": 9.6,
+      "floor": 9.5,
       "opto": 7.0,
-      "pown": 2.1,
-      "grade": 0.197,
-      "gpp_grade": 0.308,
+      "pown": 2.5,
+      "grade": 0.193,
+      "gpp_grade": 0.299,
       "injury": null
      },
      "experts": [
@@ -598,7 +598,7 @@
      ],
      "num_experts": 1,
      "rank": 11,
-     "notes": "Averaging 289 passing yards across recent starts and faces a Tampa Bay defense ranking 28th in sacks for clean pockets."
+     "notes": "Averaging 289 passing yards as the starter, he gets a clean pocket against a Tampa Bay defense ranking 28th in sacks."
     }
    ]
   },
@@ -626,26 +626,26 @@
      "injury": null,
      "dk": {
       "salary": 7200,
-      "fpts": 21.15,
+      "fpts": 21.16,
       "ppd": 2.94,
       "ceil": 34.6,
       "floor": 10.7,
       "opto": 25.9,
-      "pown": 33.0,
-      "grade": 5.702,
-      "gpp_grade": 4.559,
+      "pown": 31.0,
+      "grade": 5.697,
+      "gpp_grade": 4.561,
       "injury": null
      },
      "fd": {
       "salary": 7900,
-      "fpts": 19.67,
+      "fpts": 19.68,
       "ppd": 2.49,
       "ceil": 32.2,
       "floor": 9.9,
       "opto": 30.1,
-      "pown": 34.5,
-      "grade": 5.707,
-      "gpp_grade": 4.591,
+      "pown": 33.0,
+      "grade": 5.702,
+      "gpp_grade": 4.593,
       "injury": null
      },
      "experts": [
@@ -666,7 +666,69 @@
      ],
      "num_experts": 4,
      "rank": 1,
-     "notes": "Handles 84% of Carolina's carries inside the 10 against a Saints run defense vulnerable to rushing touchdowns."
+     "notes": "Owns 84% of recent goal-line carries against a Saints front that has allowed the fourth-most RB rushing touchdowns."
+    },
+    {
+     "player_id": "8228422",
+     "core_id": "136192",
+     "players": "Kyle Monangai",
+     "pos": "RB",
+     "team": "CHI",
+     "opp": "MIA",
+     "schedule_id": "206714",
+     "dk_rank": 2,
+     "fd_rank": 2,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
+     "slot": "CASH",
+     "site_only": null,
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": true,
+     "saver_fd": true,
+     "injury": null,
+     "dk": {
+      "salary": 5600,
+      "fpts": 17.35,
+      "ppd": 3.1,
+      "ceil": 29.1,
+      "floor": 8.4,
+      "opto": 4.3,
+      "pown": 21.6,
+      "grade": 3.306,
+      "gpp_grade": 2.977,
+      "injury": null
+     },
+     "fd": {
+      "salary": 5900,
+      "fpts": 16.67,
+      "ppd": 2.83,
+      "ceil": 27.9,
+      "floor": 8.1,
+      "opto": 7.8,
+      "pown": 22.4,
+      "grade": 3.51,
+      "gpp_grade": 3.085,
+      "injury": null
+     },
+     "experts": [
+      "Headchopper",
+      "Krayton",
+      "EBeimfohr"
+     ],
+     "expert_blurbs": [
+      {
+       "author": "ebeimfohr",
+       "text": "Kyle is my crazy off the radar RB of the week. The Bears should dominate this game, and we've seen Monangai take the lead in similar games this season at times. Swift has carried a sizable burden this year with Monangai banged up, and the Bears should be able to dominate on the ground, so both could get home, but we saw Kyle take over for a nuclear week in a similar game script against the Jets earlier this year."
+      },
+      {
+       "author": "Krayton",
+       "text": "With Swift not projected to play, Monangai now becomes an even more elite play and he\u2019s a great price play on both sites.  I will be getting heavy exposure to both Monangai and to Simone Vaki as two elite RB value plays today."
+      }
+     ],
+     "num_experts": 3,
+     "rank": 2,
+     "notes": "With D'Andre Swift out, he steps into lead-back duties as a heavy favorite after taking 69% of recent goal-line carries."
     },
     {
      "player_id": "8217222",
@@ -676,8 +738,8 @@
      "team": "LVR",
      "opp": "LAC",
      "schedule_id": "206715",
-     "dk_rank": 2,
-     "fd_rank": 2,
+     "dk_rank": 3,
+     "fd_rank": 3,
      "dk_slot": "CASH",
      "fd_slot": "CASH",
      "slot": "CASH",
@@ -691,24 +753,24 @@
       "salary": 5900,
       "fpts": 14.88,
       "ppd": 2.52,
-      "ceil": 25.5,
+      "ceil": 25.4,
       "floor": 7.2,
       "opto": 11.3,
-      "pown": 7.9,
-      "grade": 3.246,
-      "gpp_grade": 2.828,
+      "pown": 7.4,
+      "grade": 3.242,
+      "gpp_grade": 2.835,
       "injury": null
      },
      "fd": {
       "salary": 6000,
-      "fpts": 13.09,
+      "fpts": 13.08,
       "ppd": 2.18,
       "ceil": 22.4,
-      "floor": 6.4,
+      "floor": 6.3,
       "opto": 12.0,
-      "pown": 6.7,
-      "grade": 3.181,
-      "gpp_grade": 2.836,
+      "pown": 6.2,
+      "grade": 3.176,
+      "gpp_grade": 2.843,
       "injury": null
      },
      "experts": [
@@ -723,8 +785,8 @@
       }
      ],
      "num_experts": 3,
-     "rank": 2,
-     "notes": "Leads all RBs in receiving EPA per play while owning 57% of recent carries inside the 10 against a weak run defense."
+     "rank": 3,
+     "notes": "Leads RBs in receiving EPA and handles 57% of recent goal-line carries against a soft Chargers run defense."
     },
     {
      "player_id": "4687512",
@@ -734,8 +796,8 @@
      "team": "ATL",
      "opp": "CLE",
      "schedule_id": "206711",
-     "dk_rank": 3,
-     "fd_rank": 4,
+     "dk_rank": 4,
+     "fd_rank": 5,
      "dk_slot": "CASH",
      "fd_slot": "CASH",
      "slot": "CASH",
@@ -747,24 +809,24 @@
      "injury": null,
      "dk": {
       "salary": 7700,
-      "fpts": 21.11,
-      "ppd": 2.74,
+      "fpts": 21.15,
+      "ppd": 2.75,
       "ceil": 35.0,
-      "floor": 11.0,
+      "floor": 10.9,
       "opto": 20.1,
-      "pown": 27.1,
-      "grade": 1.994,
-      "gpp_grade": 0.992,
+      "pown": 24.0,
+      "grade": 1.993,
+      "gpp_grade": 0.993,
       "injury": null
      },
      "fd": {
       "salary": 8900,
-      "fpts": 19.22,
+      "fpts": 19.26,
       "ppd": 2.16,
       "ceil": 31.9,
       "floor": 10.0,
       "opto": 15.9,
-      "pown": 28.4,
+      "pown": 26.3,
       "grade": 1.676,
       "gpp_grade": 0.964,
       "injury": null
@@ -772,8 +834,8 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
-     "notes": "Owns 60% of Atlanta's goal-line carries recently while projecting second at RB from a lower salary rank."
+     "rank": 4,
+     "notes": "Handles 60% of recent goal-line carries and projects as the second-ranked RB despite a lower salary tier."
     },
     {
      "player_id": "6228586",
@@ -783,8 +845,8 @@
      "team": "TBB",
      "opp": "BAL",
      "schedule_id": "206713",
-     "dk_rank": 4,
-     "fd_rank": 3,
+     "dk_rank": 5,
+     "fd_rank": 4,
      "dk_slot": "CASH",
      "fd_slot": "CASH",
      "slot": "CASH",
@@ -798,11 +860,11 @@
       "salary": 7900,
       "fpts": 20.07,
       "ppd": 2.54,
-      "ceil": 32.7,
+      "ceil": 32.6,
       "floor": 10.4,
       "opto": 15.2,
-      "pown": 11.6,
-      "grade": 1.646,
+      "pown": 12.9,
+      "grade": 1.641,
       "gpp_grade": 0.872,
       "injury": null
      },
@@ -813,67 +875,16 @@
       "ceil": 29.9,
       "floor": 9.5,
       "opto": 27.7,
-      "pown": 19.2,
-      "grade": 2.073,
+      "pown": 16.9,
+      "grade": 2.068,
       "gpp_grade": 0.927,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 4,
-     "notes": "Carry share climbed to 74% recently while handling 80% of Tampa Bay's goal-line carries."
-    },
-    {
-     "player_id": "3492251",
-     "core_id": "33516",
-     "players": "Kenneth Walker III",
-     "pos": "RB",
-     "team": "KCC",
-     "opp": "CIN",
-     "schedule_id": "206716",
-     "dk_rank": 5,
-     "fd_rank": 5,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
-     "slot": "CASH",
-     "site_only": null,
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 8200,
-      "fpts": 20.48,
-      "ppd": 2.5,
-      "ceil": 34.0,
-      "floor": 10.2,
-      "opto": 10.9,
-      "pown": 7.9,
-      "grade": 1.495,
-      "gpp_grade": 0.964,
-      "injury": null
-     },
-     "fd": {
-      "salary": 9200,
-      "fpts": 19.18,
-      "ppd": 2.08,
-      "ceil": 31.9,
-      "floor": 9.6,
-      "opto": 12.5,
-      "pown": 10.3,
-      "grade": 1.536,
-      "gpp_grade": 0.965,
-      "injury": null
-     },
-     "experts": [
-      "Krayton"
-     ],
-     "expert_blurbs": [],
-     "num_experts": 1,
      "rank": 5,
-     "notes": "Commands 71% of Kansas City's carries inside the 10 recently while working as a home favorite."
+     "notes": "Recent carry share has climbed to 74%, paired with 80% of Tampa Bay's goal-line carries."
     },
     {
      "player_id": "8217247",
@@ -898,24 +909,24 @@
       "salary": 5800,
       "fpts": 14.57,
       "ppd": 2.51,
-      "ceil": 27.1,
+      "ceil": 27.4,
       "floor": 6.8,
       "opto": 9.5,
-      "pown": 9.3,
-      "grade": 1.076,
-      "gpp_grade": 0.722,
+      "pown": 9.2,
+      "grade": 1.072,
+      "gpp_grade": 0.736,
       "injury": null
      },
      "fd": {
       "salary": 6400,
-      "fpts": 13.6,
-      "ppd": 2.13,
-      "ceil": 25.3,
+      "fpts": 13.59,
+      "ppd": 2.12,
+      "ceil": 25.5,
       "floor": 6.3,
       "opto": 11.9,
-      "pown": 9.2,
-      "grade": 1.118,
-      "gpp_grade": 0.758,
+      "pown": 8.1,
+      "grade": 1.113,
+      "gpp_grade": 0.784,
       "injury": null
      },
      "experts": [
@@ -929,16 +940,65 @@
      ],
      "num_experts": 1,
      "rank": 6,
-     "notes": "Snap share jumped to 60% recently and he draws a Raiders defense allowing the most RB rushing yards this season."
+     "notes": "Snap share is up to 60% recently, and he faces a Raiders defense ranked 32nd in run DVOA and worst in RB rushing yards."
     },
     {
-     "player_id": "36994",
-     "core_id": "33213",
-     "players": "Christian McCaffrey",
+     "player_id": "12283371",
+     "core_id": "239234",
+     "players": "Jonah Coleman",
      "pos": "RB",
-     "team": "SFO",
-     "opp": "LAR",
-     "schedule_id": "206717",
+     "team": "DEN",
+     "opp": "NYJ",
+     "schedule_id": "206707",
+     "dk_rank": null,
+     "fd_rank": 7,
+     "dk_slot": null,
+     "fd_slot": "GPP",
+     "slot": "GPP",
+     "site_only": "FD",
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": false,
+     "injury": null,
+     "dk": {
+      "salary": 6900,
+      "fpts": 16.66,
+      "ppd": 2.41,
+      "ceil": 28.0,
+      "floor": 8.4,
+      "opto": 9.5,
+      "pown": 3.7,
+      "grade": 1.153,
+      "gpp_grade": 0.782,
+      "injury": null
+     },
+     "fd": {
+      "salary": 7400,
+      "fpts": 15.33,
+      "ppd": 2.07,
+      "ceil": 25.7,
+      "floor": 7.8,
+      "opto": 12.2,
+      "pown": 7.2,
+      "grade": 1.225,
+      "gpp_grade": 0.754,
+      "injury": null
+     },
+     "experts": [],
+     "expert_blurbs": [],
+     "num_experts": 0,
+     "rank": 7,
+     "notes": "Carry share has risen to 58% recently against a Jets front allowing the third-most RB rushing yards."
+    },
+    {
+     "player_id": "3492251",
+     "core_id": "33516",
+     "players": "Kenneth Walker III",
+     "pos": "RB",
+     "team": "KCC",
+     "opp": "CIN",
+     "schedule_id": "206716",
      "dk_rank": 6,
      "fd_rank": null,
      "dk_slot": "GPP",
@@ -951,34 +1011,85 @@
      "saver_fd": false,
      "injury": null,
      "dk": {
+      "salary": 8200,
+      "fpts": 20.57,
+      "ppd": 2.51,
+      "ceil": 33.8,
+      "floor": 10.2,
+      "opto": 10.9,
+      "pown": 7.7,
+      "grade": 1.502,
+      "gpp_grade": 0.961,
+      "injury": null
+     },
+     "fd": {
+      "salary": 9200,
+      "fpts": 19.26,
+      "ppd": 2.09,
+      "ceil": 31.6,
+      "floor": 9.6,
+      "opto": 12.5,
+      "pown": 10.8,
+      "grade": 1.542,
+      "gpp_grade": 0.958,
+      "injury": null
+     },
+     "experts": [
+      "Krayton"
+     ],
+     "expert_blurbs": [],
+     "num_experts": 1,
+     "rank": 8,
+     "notes": "Commands 71% of Kansas City's recent goal-line carries as a home favorite in a high-scoring matchup."
+    },
+    {
+     "player_id": "36994",
+     "core_id": "33213",
+     "players": "Christian McCaffrey",
+     "pos": "RB",
+     "team": "SFO",
+     "opp": "LAR",
+     "schedule_id": "206717",
+     "dk_rank": 7,
+     "fd_rank": null,
+     "dk_slot": "GPP",
+     "fd_slot": null,
+     "slot": "GPP",
+     "site_only": "DK",
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": false,
+     "injury": null,
+     "dk": {
       "salary": 8600,
-      "fpts": 20.06,
+      "fpts": 20.04,
       "ppd": 2.33,
-      "ceil": 32.8,
+      "ceil": 32.6,
       "floor": 10.3,
       "opto": 5.8,
-      "pown": 6.9,
-      "grade": 1.177,
-      "gpp_grade": 0.887,
+      "pown": 6.7,
+      "grade": 1.17,
+      "gpp_grade": 0.885,
       "injury": null
      },
      "fd": {
       "salary": 9000,
-      "fpts": 18.0,
+      "fpts": 17.99,
       "ppd": 2.0,
-      "ceil": 29.4,
+      "ceil": 29.3,
       "floor": 9.3,
       "opto": 9.5,
-      "pown": 11.2,
-      "grade": 1.3,
-      "gpp_grade": 0.834,
+      "pown": 10.4,
+      "grade": 1.294,
+      "gpp_grade": 0.829,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 7,
-     "notes": "Controls 83% of San Francisco's goal-line carries, though the Rams allow the fewest recent RB rushing yards."
+     "rank": 9,
+     "notes": "Controls 83% of recent goal-line carries as a favorite, though the Rams have allowed the fewest RB rushing yards lately."
     },
     {
      "player_id": "35530",
@@ -988,7 +1099,7 @@
      "team": "BAL",
      "opp": "TBB",
      "schedule_id": "206713",
-     "dk_rank": 7,
+     "dk_rank": 8,
      "fd_rank": 8,
      "dk_slot": "GPP",
      "fd_slot": "GPP",
@@ -1001,82 +1112,33 @@
      "injury": null,
      "dk": {
       "salary": 6500,
-      "fpts": 16.05,
-      "ppd": 2.47,
-      "ceil": 27.9,
-      "floor": 7.3,
+      "fpts": 16.1,
+      "ppd": 2.48,
+      "ceil": 28.1,
+      "floor": 7.4,
       "opto": 10.8,
-      "pown": 3.9,
-      "grade": 1.194,
-      "gpp_grade": 0.79,
+      "pown": 4.6,
+      "grade": 1.196,
+      "gpp_grade": 0.791,
       "injury": null
      },
      "fd": {
       "salary": 8400,
-      "fpts": 14.94,
+      "fpts": 14.98,
       "ppd": 1.78,
-      "ceil": 25.9,
-      "floor": 6.8,
+      "ceil": 26.1,
+      "floor": 6.9,
       "opto": 5.3,
-      "pown": 4.6,
-      "grade": 0.833,
+      "pown": 5.2,
+      "grade": 0.835,
       "gpp_grade": 0.743,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 8,
-     "notes": "Owns 86% of Baltimore's carries inside the 10 recently, offsetting a matchup that limits RB targets."
-    },
-    {
-     "player_id": "12283371",
-     "core_id": "239234",
-     "players": "Jonah Coleman",
-     "pos": "RB",
-     "team": "DEN",
-     "opp": "NYJ",
-     "schedule_id": "206707",
-     "dk_rank": 8,
-     "fd_rank": 7,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
-     "slot": "GPP",
-     "site_only": null,
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 6900,
-      "fpts": 16.69,
-      "ppd": 2.42,
-      "ceil": 28.0,
-      "floor": 8.5,
-      "opto": 9.5,
-      "pown": 5.5,
-      "grade": 1.161,
-      "gpp_grade": 0.754,
-      "injury": null
-     },
-     "fd": {
-      "salary": 7400,
-      "fpts": 15.36,
-      "ppd": 2.08,
-      "ceil": 25.7,
-      "floor": 7.8,
-      "opto": 12.2,
-      "pown": 7.5,
-      "grade": 1.233,
-      "gpp_grade": 0.75,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 9,
-     "notes": "Snap share rose to 71% recently against a Jets defense allowing the third-most RB rushing yards."
+     "rank": 10,
+     "notes": "Dominates goal-line work with 86% of recent short-yardage carries as a home favorite, offsetting low target volume."
     }
    ]
   },
@@ -1104,26 +1166,26 @@
      "injury": null,
      "dk": {
       "salary": 6500,
-      "fpts": 18.17,
+      "fpts": 18.21,
       "ppd": 2.8,
-      "ceil": 35.0,
+      "ceil": 35.3,
       "floor": 7.9,
       "opto": 29.0,
-      "pown": 26.2,
-      "grade": 4.923,
-      "gpp_grade": 3.407,
+      "pown": 34.1,
+      "grade": 4.928,
+      "gpp_grade": 3.423,
       "injury": null
      },
      "fd": {
       "salary": 6700,
-      "fpts": 14.96,
-      "ppd": 2.23,
-      "ceil": 28.8,
+      "fpts": 15.0,
+      "ppd": 2.24,
+      "ceil": 29.0,
       "floor": 6.5,
       "opto": 33.7,
-      "pown": 25.8,
-      "grade": 5.057,
-      "gpp_grade": 3.495,
+      "pown": 31.5,
+      "grade": 5.062,
+      "gpp_grade": 3.513,
       "injury": null
      },
      "experts": [
@@ -1143,7 +1205,7 @@
      ],
      "num_experts": 3,
      "rank": 1,
-     "notes": "Draws a 31% target rate per route when aligned out wide against a Detroit secondary that struggles with isolated WRs."
+     "notes": "Draws a Detroit secondary struggling against outside receivers, where Tate earns a 31% target rate per route."
     },
     {
      "player_id": "2862069",
@@ -1166,26 +1228,26 @@
      "injury": null,
      "dk": {
       "salary": 6900,
-      "fpts": 16.23,
+      "fpts": 16.21,
       "ppd": 2.35,
       "ceil": 32.0,
-      "floor": 6.7,
+      "floor": 6.8,
       "opto": 13.9,
-      "pown": 20.9,
-      "grade": 3.823,
-      "gpp_grade": 3.197,
+      "pown": 21.7,
+      "grade": 3.818,
+      "gpp_grade": 3.199,
       "injury": null
      },
      "fd": {
       "salary": 7700,
-      "fpts": 13.51,
+      "fpts": 13.49,
       "ppd": 1.75,
-      "ceil": 26.7,
-      "floor": 5.6,
+      "ceil": 26.6,
+      "floor": 5.7,
       "opto": 12.3,
-      "pown": 21.5,
-      "grade": 3.764,
-      "gpp_grade": 3.256,
+      "pown": 22.9,
+      "grade": 3.758,
+      "gpp_grade": 3.257,
       "injury": null
      },
      "experts": [
@@ -1205,7 +1267,7 @@
      ],
      "num_experts": 3,
      "rank": 2,
-     "notes": "Has a 44% target share in his QB's recent starts and faces an Indy defense allowing the fifth-most points per game."
+     "notes": "Has drawn a 44% target share over Joe Milton's last three starts and faces a Colts defense allowing heavy passing touchdowns."
     },
     {
      "player_id": "6228204",
@@ -1216,38 +1278,38 @@
      "opp": "LVR",
      "schedule_id": "206715",
      "dk_rank": 3,
-     "fd_rank": 8,
+     "fd_rank": null,
      "dk_slot": "CASH",
-     "fd_slot": "GPP",
+     "fd_slot": null,
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": true,
-     "saver_fd": true,
+     "saver_fd": false,
      "injury": null,
      "dk": {
       "salary": 5100,
-      "fpts": 12.58,
-      "ppd": 2.47,
+      "fpts": 12.57,
+      "ppd": 2.46,
       "ceil": 26.7,
-      "floor": 4.6,
+      "floor": 4.5,
       "opto": 12.0,
-      "pown": 13.0,
-      "grade": 1.454,
-      "gpp_grade": 0.902,
+      "pown": 14.1,
+      "grade": 1.45,
+      "gpp_grade": 0.908,
       "injury": null
      },
      "fd": {
       "salary": 6400,
-      "fpts": 10.37,
+      "fpts": 10.36,
       "ppd": 1.62,
       "ceil": 22.0,
-      "floor": 3.8,
+      "floor": 3.7,
       "opto": 6.9,
-      "pown": 9.8,
-      "grade": 1.114,
-      "gpp_grade": 0.893,
+      "pown": 10.8,
+      "grade": 1.111,
+      "gpp_grade": 0.896,
       "injury": null
      },
      "experts": [
@@ -1266,113 +1328,7 @@
      ],
      "num_experts": 2,
      "rank": 3,
-     "notes": "Target share climbed to 27% recently against a Raiders defense allowing the third-most touchdown passes."
-    },
-    {
-     "player_id": "3491483",
-     "core_id": "134955",
-     "players": "Jameson Williams",
-     "pos": "WR",
-     "team": "DET",
-     "opp": "TEN",
-     "schedule_id": "206710",
-     "dk_rank": null,
-     "fd_rank": 4,
-     "dk_slot": null,
-     "fd_slot": "CASH",
-     "slot": "CASH",
-     "site_only": "FD",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": true,
-     "injury": null,
-     "dk": {
-      "salary": 6200,
-      "fpts": 14.34,
-      "ppd": 2.31,
-      "ceil": 30.1,
-      "floor": 5.1,
-      "opto": 11.2,
-      "pown": 10.3,
-      "grade": 1.44,
-      "gpp_grade": 0.935,
-      "injury": null
-     },
-     "fd": {
-      "salary": 6800,
-      "fpts": 12.38,
-      "ppd": 1.82,
-      "ceil": 26.0,
-      "floor": 4.4,
-      "opto": 17.1,
-      "pown": 11.9,
-      "grade": 1.793,
-      "gpp_grade": 1.062,
-      "injury": null
-     },
-     "experts": [
-      "Headchopper",
-      "Krayton"
-     ],
-     "expert_blurbs": [
-      {
-       "author": "headChopper",
-       "text": "Tennessee allows the most fantasy points per game to WRs in the league, ranks No. 1 in fantasy points allowed to outside WRs, and gives up 10.15 yards per target. I'll tag Jameson Williams here because he should draw significantly lower ownership than his teammate, Amon-Ra St. Brown."
-      }
-     ],
-     "num_experts": 2,
-     "rank": 4,
-     "notes": "Faces a Tennessee secondary allowing the most fantasy points to perimeter WRs and 10.15 yards per target."
-    },
-    {
-     "player_id": "4687538",
-     "core_id": "136555",
-     "players": "Zay Flowers",
-     "pos": "WR",
-     "team": "BAL",
-     "opp": "TBB",
-     "schedule_id": "206713",
-     "dk_rank": null,
-     "fd_rank": 5,
-     "dk_slot": null,
-     "fd_slot": "CASH",
-     "slot": "CASH",
-     "site_only": "FD",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 7400,
-      "fpts": 18.62,
-      "ppd": 2.52,
-      "ceil": 34.4,
-      "floor": 8.6,
-      "opto": 24.7,
-      "pown": 14.8,
-      "grade": 2.447,
-      "gpp_grade": 1.027,
-      "injury": null
-     },
-     "fd": {
-      "salary": 7600,
-      "fpts": 15.36,
-      "ppd": 2.02,
-      "ceil": 28.3,
-      "floor": 7.1,
-      "opto": 27.6,
-      "pown": 16.6,
-      "grade": 2.581,
-      "gpp_grade": 1.111,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 5,
-     "notes": "Handles 25% of Baltimore's red-zone targets recently, though his air-yards share has dipped to 19%."
+     "notes": "Target share has jumped to 27% recently, and he draws a Raiders secondary allowing the third-most passing touchdowns."
     },
     {
      "player_id": "21625",
@@ -1395,33 +1351,131 @@
      "injury": null,
      "dk": {
       "salary": 5800,
-      "fpts": 13.69,
+      "fpts": 13.71,
       "ppd": 2.36,
       "ceil": 27.1,
-      "floor": 5.4,
+      "floor": 5.5,
       "opto": 9.1,
-      "pown": 9.0,
-      "grade": 1.295,
-      "gpp_grade": 0.753,
+      "pown": 7.8,
+      "grade": 1.297,
+      "gpp_grade": 0.772,
       "injury": null
      },
      "fd": {
       "salary": 6100,
-      "fpts": 11.12,
+      "fpts": 11.13,
       "ppd": 1.82,
       "ceil": 22.0,
       "floor": 4.4,
       "opto": 10.7,
-      "pown": 10.0,
-      "grade": 1.399,
-      "gpp_grade": 0.788,
+      "pown": 9.4,
+      "grade": 1.4,
+      "gpp_grade": 0.797,
+      "injury": null
+     },
+     "experts": [],
+     "expert_blurbs": [],
+     "num_experts": 0,
+     "rank": 4,
+     "notes": "Commands 36% of recent red-zone targets against a Texans secondary allowing the third-most WR yards this season."
+    },
+    {
+     "player_id": "4687538",
+     "core_id": "136555",
+     "players": "Zay Flowers",
+     "pos": "WR",
+     "team": "BAL",
+     "opp": "TBB",
+     "schedule_id": "206713",
+     "dk_rank": null,
+     "fd_rank": 5,
+     "dk_slot": null,
+     "fd_slot": "CASH",
+     "slot": "CASH",
+     "site_only": "FD",
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": false,
+     "injury": null,
+     "dk": {
+      "salary": 7400,
+      "fpts": 18.64,
+      "ppd": 2.52,
+      "ceil": 34.2,
+      "floor": 8.6,
+      "opto": 24.7,
+      "pown": 17.4,
+      "grade": 2.449,
+      "gpp_grade": 1.027,
+      "injury": null
+     },
+     "fd": {
+      "salary": 7600,
+      "fpts": 15.38,
+      "ppd": 2.02,
+      "ceil": 28.2,
+      "floor": 7.1,
+      "opto": 27.6,
+      "pown": 16.6,
+      "grade": 2.583,
+      "gpp_grade": 1.11,
+      "injury": null
+     },
+     "experts": [],
+     "expert_blurbs": [],
+     "num_experts": 0,
+     "rank": 5,
+     "notes": "Accounts for 25% of Baltimore's recent red-zone targets, though his air-yards share has dipped to 19%."
+    },
+    {
+     "player_id": "2861874",
+     "core_id": "55094",
+     "players": "Nico Collins",
+     "pos": "WR",
+     "team": "HOU",
+     "opp": "WAS",
+     "schedule_id": "206709",
+     "dk_rank": null,
+     "fd_rank": 6,
+     "dk_slot": null,
+     "fd_slot": "GPP",
+     "slot": "GPP",
+     "site_only": "FD",
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": false,
+     "injury": null,
+     "dk": {
+      "salary": 7000,
+      "fpts": 15.19,
+      "ppd": 2.17,
+      "ceil": 30.7,
+      "floor": 5.9,
+      "opto": 7.7,
+      "pown": 7.8,
+      "grade": 1.209,
+      "gpp_grade": 0.873,
+      "injury": null
+     },
+     "fd": {
+      "salary": 7900,
+      "fpts": 12.68,
+      "ppd": 1.61,
+      "ceil": 25.6,
+      "floor": 4.9,
+      "opto": 8.5,
+      "pown": 8.0,
+      "grade": 1.278,
+      "gpp_grade": 0.926,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 6,
-     "notes": "Commands 36% of Washington's recent red-zone targets against a Houston defense allowing the third-most WR yards."
+     "notes": "Air-yards share has climbed to 41% over the last four weeks, giving him strong downfield upside."
     },
     {
      "player_id": "2861659",
@@ -1444,33 +1498,84 @@
      "injury": null,
      "dk": {
       "salary": 8400,
-      "fpts": 21.82,
-      "ppd": 2.6,
-      "ceil": 38.6,
-      "floor": 9.8,
+      "fpts": 21.9,
+      "ppd": 2.61,
+      "ceil": 38.1,
+      "floor": 9.9,
       "opto": 17.2,
-      "pown": 21.9,
-      "grade": 2.477,
-      "gpp_grade": 1.199,
+      "pown": 20.4,
+      "grade": 2.489,
+      "gpp_grade": 1.185,
       "injury": null
      },
      "fd": {
       "salary": 8900,
-      "fpts": 18.29,
+      "fpts": 18.37,
       "ppd": 2.06,
-      "ceil": 32.3,
-      "floor": 8.2,
+      "ceil": 31.9,
+      "floor": 8.3,
       "opto": 25.8,
-      "pown": 26.0,
-      "grade": 2.843,
-      "gpp_grade": 1.296,
+      "pown": 26.9,
+      "grade": 2.856,
+      "gpp_grade": 1.284,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 7,
-     "notes": "Draws a Tennessee secondary allowing the most recent WR yards despite a slight dip to a 24% target share."
+     "notes": "Faces a Tennessee secondary allowing the most WR yards over the last four weeks, offsetting a slight dip in target share."
+    },
+    {
+     "player_id": "6227815",
+     "core_id": "136241",
+     "players": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "opp": "MIA",
+     "schedule_id": "206714",
+     "dk_rank": null,
+     "fd_rank": 8,
+     "dk_slot": null,
+     "fd_slot": "GPP",
+     "slot": "GPP",
+     "site_only": "FD",
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": true,
+     "injury": null,
+     "dk": {
+      "salary": 5700,
+      "fpts": 12.68,
+      "ppd": 2.22,
+      "ceil": 26.8,
+      "floor": 4.3,
+      "opto": 6.2,
+      "pown": 8.9,
+      "grade": 1.029,
+      "gpp_grade": 0.771,
+      "injury": null
+     },
+     "fd": {
+      "salary": 6400,
+      "fpts": 10.78,
+      "ppd": 1.68,
+      "ceil": 22.8,
+      "floor": 3.6,
+      "opto": 8.3,
+      "pown": 6.9,
+      "grade": 1.198,
+      "gpp_grade": 0.887,
+      "injury": null
+     },
+     "experts": [
+      "Krayton"
+     ],
+     "expert_blurbs": [],
+     "num_experts": 1,
+     "rank": 8,
+     "notes": "Owns 46% of Chicago's recent red-zone targets, though Miami has allowed the fewest WR targets this season."
     },
     {
      "player_id": "4688187",
@@ -1493,43 +1598,100 @@
      "injury": null,
      "dk": {
       "salary": 9400,
-      "fpts": 22.05,
+      "fpts": 22.07,
       "ppd": 2.35,
-      "ceil": 37.1,
-      "floor": 9.8,
+      "ceil": 37.0,
+      "floor": 9.9,
       "opto": 5.5,
-      "pown": 8.1,
-      "grade": 1.78,
-      "gpp_grade": 1.128,
+      "pown": 8.3,
+      "grade": 1.781,
+      "gpp_grade": 1.126,
       "injury": null
      },
      "fd": {
       "salary": 9200,
-      "fpts": 18.65,
+      "fpts": 18.67,
       "ppd": 2.03,
-      "ceil": 31.4,
-      "floor": 8.3,
+      "ceil": 31.3,
+      "floor": 8.4,
       "opto": 16.9,
-      "pown": 15.5,
-      "grade": 2.523,
+      "pown": 16.8,
+      "grade": 2.524,
       "gpp_grade": 1.242,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 8,
-     "notes": "Projects as the top WR, though his 18.8 points per game recently have outpaced 12.4 expected points."
+     "rank": 9,
+     "notes": "Projects as the top WR overall as a heavy home favorite, though recent production has outpaced his target volume."
     },
     {
-     "player_id": "2861874",
-     "core_id": "55094",
-     "players": "Nico Collins",
+     "player_id": "3491483",
+     "core_id": "134955",
+     "players": "Jameson Williams",
      "pos": "WR",
-     "team": "HOU",
-     "opp": "WAS",
-     "schedule_id": "206709",
+     "team": "DET",
+     "opp": "TEN",
+     "schedule_id": "206710",
      "dk_rank": 7,
+     "fd_rank": 4,
+     "dk_slot": "GPP",
+     "fd_slot": "CASH",
+     "slot": "GPP",
+     "site_only": null,
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": true,
+     "injury": null,
+     "dk": {
+      "salary": 6200,
+      "fpts": 14.34,
+      "ppd": 2.31,
+      "ceil": 30.1,
+      "floor": 5.2,
+      "opto": 11.2,
+      "pown": 8.5,
+      "grade": 1.439,
+      "gpp_grade": 0.96,
+      "injury": null
+     },
+     "fd": {
+      "salary": 6800,
+      "fpts": 12.37,
+      "ppd": 1.82,
+      "ceil": 25.9,
+      "floor": 4.4,
+      "opto": 17.1,
+      "pown": 10.7,
+      "grade": 1.789,
+      "gpp_grade": 1.064,
+      "injury": null
+     },
+     "experts": [
+      "Headchopper",
+      "Krayton"
+     ],
+     "expert_blurbs": [
+      {
+       "author": "headChopper",
+       "text": "Tennessee allows the most fantasy points per game to WRs in the league, ranks No. 1 in fantasy points allowed to outside WRs, and gives up 10.15 yards per target. I'll tag Jameson Williams here because he should draw significantly lower ownership than his teammate, Amon-Ra St. Brown."
+      }
+     ],
+     "num_experts": 2,
+     "rank": 10,
+     "notes": "Faces a Tennessee defense allowing the most fantasy points to outside receivers and 10.15 yards per target."
+    },
+    {
+     "player_id": "1844128",
+     "core_id": "50520",
+     "players": "Tee Higgins",
+     "pos": "WR",
+     "team": "CIN",
+     "opp": "KCC",
+     "schedule_id": "206716",
+     "dk_rank": 8,
      "fd_rank": 7,
      "dk_slot": "GPP",
      "fd_slot": "GPP",
@@ -1541,83 +1703,34 @@
      "saver_fd": false,
      "injury": null,
      "dk": {
-      "salary": 7000,
-      "fpts": 15.17,
-      "ppd": 2.17,
-      "ceil": 31.0,
-      "floor": 5.9,
-      "opto": 7.7,
-      "pown": 6.6,
-      "grade": 1.207,
-      "gpp_grade": 0.901,
-      "injury": null
-     },
-     "fd": {
-      "salary": 7900,
-      "fpts": 12.65,
-      "ppd": 1.6,
-      "ceil": 25.9,
-      "floor": 4.9,
-      "opto": 8.5,
-      "pown": 9.5,
-      "grade": 1.274,
-      "gpp_grade": 0.913,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 9,
-     "notes": "Air-yards share climbed to 41% recently from a 31% season average as Houston's primary downfield read."
-    },
-    {
-     "player_id": "1844128",
-     "core_id": "50520",
-     "players": "Tee Higgins",
-     "pos": "WR",
-     "team": "CIN",
-     "opp": "KCC",
-     "schedule_id": "206716",
-     "dk_rank": 8,
-     "fd_rank": 6,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
-     "slot": "GPP",
-     "site_only": null,
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
       "salary": 7300,
-      "fpts": 14.61,
+      "fpts": 14.6,
       "ppd": 2.0,
-      "ceil": 29.8,
+      "ceil": 30.0,
       "floor": 5.7,
       "opto": 3.4,
-      "pown": 3.6,
-      "grade": 0.845,
-      "gpp_grade": 0.87,
+      "pown": 3.1,
+      "grade": 0.842,
+      "gpp_grade": 0.887,
       "injury": null
      },
      "fd": {
       "salary": 7500,
-      "fpts": 12.18,
+      "fpts": 12.17,
       "ppd": 1.62,
-      "ceil": 24.9,
-      "floor": 4.8,
+      "ceil": 25.0,
+      "floor": 4.7,
       "opto": 7.5,
-      "pown": 6.9,
-      "grade": 1.219,
-      "gpp_grade": 0.913,
+      "pown": 7.7,
+      "grade": 1.215,
+      "gpp_grade": 0.912,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 10,
-     "notes": "Air-yards share dropped to 23% recently and Kansas City has allowed the fewest recent WR yards."
+     "rank": 11,
+     "notes": "Air-yards share has dropped to 23% lately against a Chiefs defense allowing the fewest recent WR receiving yards."
     }
    ]
   },
@@ -1648,23 +1761,23 @@
       "fpts": 14.69,
       "ppd": 2.16,
       "ceil": 30.0,
-      "floor": 5.5,
+      "floor": 5.4,
       "opto": 7.0,
-      "pown": 7.0,
+      "pown": 6.0,
       "grade": 3.251,
-      "gpp_grade": 3.633,
+      "gpp_grade": 3.647,
       "injury": "Q"
      },
      "fd": {
       "salary": 7200,
       "fpts": 12.22,
       "ppd": 1.7,
-      "ceil": 25.0,
+      "ceil": 24.9,
       "floor": 4.5,
       "opto": 13.0,
-      "pown": 8.9,
+      "pown": 10.7,
       "grade": 4.024,
-      "gpp_grade": 3.793,
+      "gpp_grade": 3.776,
       "injury": "Q"
      },
      "experts": [
@@ -1684,7 +1797,7 @@
      ],
      "num_experts": 3,
      "rank": 1,
-     "notes": "Targeted on 26% of his routes with 2.60 yards per route run against a Chargers defense allowing the most recent TE yards."
+     "notes": "Targeted on 26% of his routes and faces a Chargers defense allowing the most TE yards over the last four weeks."
     },
     {
      "player_id": "4687728",
@@ -1707,33 +1820,33 @@
      "injury": null,
      "dk": {
       "salary": 4700,
-      "fpts": 11.66,
+      "fpts": 11.67,
       "ppd": 2.48,
-      "ceil": 24.5,
-      "floor": 3.8,
+      "ceil": 24.4,
+      "floor": 3.9,
       "opto": 11.2,
-      "pown": 16.1,
-      "grade": 2.413,
-      "gpp_grade": 1.072,
+      "pown": 13.1,
+      "grade": 2.415,
+      "gpp_grade": 1.068,
       "injury": null
      },
      "fd": {
       "salary": 5500,
       "fpts": 9.66,
       "ppd": 1.76,
-      "ceil": 20.3,
+      "ceil": 20.2,
       "floor": 3.2,
       "opto": 12.4,
-      "pown": 14.7,
+      "pown": 12.3,
       "grade": 2.554,
-      "gpp_grade": 1.213,
+      "gpp_grade": 1.208,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 2,
-     "notes": "Projects ahead of his sixth-ranked TE salary, though his route participation dipped to 64% recently."
+     "notes": "Projects well ahead of his TE6 salary in a high-scoring spot, though his route rate has dipped to 64% recently."
     },
     {
      "player_id": "3491778",
@@ -1761,9 +1874,9 @@
       "ceil": 22.0,
       "floor": 4.0,
       "opto": 11.4,
-      "pown": 13.9,
+      "pown": 13.7,
       "grade": 2.37,
-      "gpp_grade": 0.947,
+      "gpp_grade": 0.948,
       "injury": null
      },
      "fd": {
@@ -1771,18 +1884,18 @@
       "fpts": 8.63,
       "ppd": 1.76,
       "ceil": 17.4,
-      "floor": 3.1,
+      "floor": 3.2,
       "opto": 11.8,
-      "pown": 13.7,
+      "pown": 12.7,
       "grade": 2.37,
-      "gpp_grade": 1.025,
+      "gpp_grade": 1.027,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 3,
-     "notes": "Projects fifth at tight end while priced eighth, giving him value with Washington playing as an underdog."
+     "notes": "Projects fifth at TE against his eighth-ranked salary in a trailing game script that favors tight end targets."
     },
     {
      "player_id": "6228551",
@@ -1793,11 +1906,11 @@
      "opp": "NYG",
      "schedule_id": "206718",
      "dk_rank": 4,
-     "fd_rank": 8,
+     "fd_rank": null,
      "dk_slot": "CASH",
-     "fd_slot": "GPP",
+     "fd_slot": null,
      "slot": "CASH",
-     "site_only": null,
+     "site_only": "DK",
      "core_dk": false,
      "core_fd": false,
      "saver_dk": true,
@@ -1805,33 +1918,33 @@
      "injury": null,
      "dk": {
       "salary": 3800,
-      "fpts": 8.11,
+      "fpts": 8.1,
       "ppd": 2.13,
-      "ceil": 18.4,
-      "floor": 2.1,
+      "ceil": 18.1,
+      "floor": 2.2,
       "opto": 4.1,
-      "pown": 2.5,
-      "grade": 1.166,
-      "gpp_grade": 0.829,
+      "pown": 2.4,
+      "grade": 1.163,
+      "gpp_grade": 0.813,
       "injury": null
      },
      "fd": {
       "salary": 5000,
       "fpts": 6.67,
       "ppd": 1.33,
-      "ceil": 15.1,
+      "ceil": 14.9,
       "floor": 1.8,
       "opto": 3.0,
       "pown": 1.7,
       "grade": 1.109,
-      "gpp_grade": 0.901,
+      "gpp_grade": 0.887,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 4,
-     "notes": "Captures 50% of Seattle's recent red-zone targets while projecting ahead of his 12th-ranked TE salary."
+     "notes": "Has earned 50% of Seattle's recent red-zone targets while projecting ahead of his TE12 salary tier."
     },
     {
      "player_id": "18314",
@@ -1854,26 +1967,26 @@
      "injury": null,
      "dk": {
       "salary": 5200,
-      "fpts": 11.22,
+      "fpts": 11.24,
       "ppd": 2.16,
       "ceil": 24.1,
-      "floor": 3.6,
+      "floor": 3.7,
       "opto": 6.5,
-      "pown": 12.8,
-      "grade": 1.731,
+      "pown": 11.4,
+      "grade": 1.737,
       "gpp_grade": 1.034,
       "injury": null
      },
      "fd": {
       "salary": 6000,
-      "fpts": 9.17,
+      "fpts": 9.2,
       "ppd": 1.53,
       "ceil": 19.7,
       "floor": 3.0,
       "opto": 7.8,
-      "pown": 13.1,
-      "grade": 1.948,
-      "gpp_grade": 1.147,
+      "pown": 12.7,
+      "grade": 1.956,
+      "gpp_grade": 1.151,
       "injury": null
      },
      "experts": [
@@ -1887,7 +2000,105 @@
      ],
      "num_experts": 1,
      "rank": 5,
-     "notes": "Has seven targets in recent games and faces a Cincinnati defense allowing the third-most TE receiving yards."
+     "notes": "Draws seven targets weekly against a Bengals defense allowing the third-most TE yards in a Likely pass-heavy script."
+    },
+    {
+     "player_id": "8222999",
+     "core_id": "235727",
+     "players": "Harold Fannin",
+     "pos": "TE",
+     "team": "CLE",
+     "opp": "ATL",
+     "schedule_id": "206711",
+     "dk_rank": null,
+     "fd_rank": 6,
+     "dk_slot": null,
+     "fd_slot": "GPP",
+     "slot": "GPP",
+     "site_only": "FD",
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": false,
+     "injury": null,
+     "dk": {
+      "salary": 5100,
+      "fpts": 9.61,
+      "ppd": 1.88,
+      "ceil": 19.8,
+      "floor": 3.2,
+      "opto": 2.5,
+      "pown": 3.0,
+      "grade": 0.965,
+      "gpp_grade": 0.834,
+      "injury": null
+     },
+     "fd": {
+      "salary": 5700,
+      "fpts": 7.72,
+      "ppd": 1.35,
+      "ceil": 15.9,
+      "floor": 2.5,
+      "opto": 3.7,
+      "pown": 3.5,
+      "grade": 1.28,
+      "gpp_grade": 0.914,
+      "injury": null
+     },
+     "experts": [],
+     "expert_blurbs": [],
+     "num_experts": 0,
+     "rank": 6,
+     "notes": "Projects eighth at TE despite his fifth-ranked salary, with a low-scoring script that could cap red-zone targets."
+    },
+    {
+     "player_id": "8217153",
+     "core_id": "137548",
+     "players": "Tyler Warren",
+     "pos": "TE",
+     "team": "IND",
+     "opp": "PHI",
+     "schedule_id": "206712",
+     "dk_rank": null,
+     "fd_rank": 7,
+     "dk_slot": null,
+     "fd_slot": "GPP",
+     "slot": "GPP",
+     "site_only": "FD",
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": false,
+     "injury": null,
+     "dk": {
+      "salary": 4500,
+      "fpts": 9.66,
+      "ppd": 2.15,
+      "ceil": 20.4,
+      "floor": 3.1,
+      "opto": 6.5,
+      "pown": 7.1,
+      "grade": 1.538,
+      "gpp_grade": 0.848,
+      "injury": null
+     },
+     "fd": {
+      "salary": 5300,
+      "fpts": 7.79,
+      "ppd": 1.47,
+      "ceil": 16.4,
+      "floor": 2.5,
+      "opto": 6.7,
+      "pown": 8.2,
+      "grade": 1.633,
+      "gpp_grade": 0.913,
+      "injury": null
+     },
+     "experts": [],
+     "expert_blurbs": [],
+     "num_experts": 0,
+     "rank": 7,
+     "notes": "Faces an Eagles defense allowing the fewest TE targets this season, though an underdog script could sustain his route volume."
     },
     {
      "player_id": "37069",
@@ -1910,82 +2121,33 @@
      "injury": null,
      "dk": {
       "salary": 6500,
-      "fpts": 12.55,
+      "fpts": 12.54,
       "ppd": 1.93,
-      "ceil": 26.7,
-      "floor": 3.8,
+      "ceil": 26.5,
+      "floor": 3.9,
       "opto": 2.8,
-      "pown": 3.4,
-      "grade": 1.276,
-      "gpp_grade": 1.181,
+      "pown": 4.8,
+      "grade": 1.273,
+      "gpp_grade": 1.147,
       "injury": null
      },
      "fd": {
       "salary": 6600,
-      "fpts": 10.52,
+      "fpts": 10.51,
       "ppd": 1.59,
-      "ceil": 22.4,
-      "floor": 3.2,
+      "ceil": 22.2,
+      "floor": 3.3,
       "opto": 9.3,
-      "pown": 7.1,
-      "grade": 2.265,
-      "gpp_grade": 1.335,
+      "pown": 7.5,
+      "grade": 2.262,
+      "gpp_grade": 1.316,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 6,
-     "notes": "Draws 27% of San Francisco's red-zone targets recently, though his route participation dipped to 59%."
-    },
-    {
-     "player_id": "3491355",
-     "core_id": "126944",
-     "players": "Isaiah Likely",
-     "pos": "TE",
-     "team": "NYG",
-     "opp": "SEA",
-     "schedule_id": "206718",
-     "dk_rank": null,
-     "fd_rank": 7,
-     "dk_slot": null,
-     "fd_slot": "GPP",
-     "slot": "GPP",
-     "site_only": "FD",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 5900,
-      "fpts": 10.48,
-      "ppd": 1.78,
-      "ceil": 20.3,
-      "floor": 4.0,
-      "opto": 1.3,
-      "pown": 1.5,
-      "grade": 0.801,
-      "gpp_grade": 0.861,
-      "injury": null
-     },
-     "fd": {
-      "salary": 6200,
-      "fpts": 8.23,
-      "ppd": 1.33,
-      "ceil": 15.9,
-      "floor": 3.2,
-      "opto": 3.2,
-      "pown": 3.3,
-      "grade": 1.251,
-      "gpp_grade": 0.903,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 7,
-     "notes": "Route participation dropped to 66% recently from 78% on the season, creating risk at a high TE salary."
+     "rank": 8,
+     "notes": "Commands 27% of recent red-zone targets, though his route participation has dropped to 59%."
     },
     {
      "player_id": "2862165",
@@ -2011,11 +2173,11 @@
       "fpts": 5.98,
       "ppd": 2.06,
       "ceil": 16.4,
-      "floor": 0.2,
+      "floor": 0.1,
       "opto": 3.0,
-      "pown": 2.1,
+      "pown": 2.8,
       "grade": 0.89,
-      "gpp_grade": 0.894,
+      "gpp_grade": 0.882,
       "injury": null
      },
      "fd": {
@@ -2023,7 +2185,7 @@
       "fpts": 4.86,
       "ppd": 1.01,
       "ceil": 13.4,
-      "floor": 0.2,
+      "floor": 0.1,
       "opto": 1.3,
       "pown": 1.3,
       "grade": 0.578,
@@ -2045,19 +2207,19 @@
       }
      ],
      "num_experts": 2,
-     "rank": 8,
-     "notes": "Snap share rose to 77% recently with 10 red-zone targets this year against a Saints defense soft to tight ends."
+     "rank": 9,
+     "notes": "Snap share is up to 77% lately with red-zone usage against a Saints defense allowing the 10th-most TE yards."
     },
     {
-     "player_id": "8217153",
-     "core_id": "137548",
-     "players": "Tyler Warren",
+     "player_id": "3491355",
+     "core_id": "126944",
+     "players": "Isaiah Likely",
      "pos": "TE",
-     "team": "IND",
-     "opp": "PHI",
-     "schedule_id": "206712",
+     "team": "NYG",
+     "opp": "SEA",
+     "schedule_id": "206718",
      "dk_rank": 8,
-     "fd_rank": 6,
+     "fd_rank": 8,
      "dk_slot": "GPP",
      "fd_slot": "GPP",
      "slot": "GPP",
@@ -2068,89 +2230,40 @@
      "saver_fd": false,
      "injury": null,
      "dk": {
-      "salary": 4500,
-      "fpts": 9.67,
-      "ppd": 2.15,
-      "ceil": 20.5,
-      "floor": 3.1,
-      "opto": 6.5,
-      "pown": 6.7,
-      "grade": 1.541,
-      "gpp_grade": 0.862,
+      "salary": 5900,
+      "fpts": 10.49,
+      "ppd": 1.78,
+      "ceil": 20.4,
+      "floor": 4.1,
+      "opto": 1.3,
+      "pown": 2.5,
+      "grade": 0.804,
+      "gpp_grade": 0.849,
       "injury": null
      },
      "fd": {
-      "salary": 5300,
-      "fpts": 7.81,
-      "ppd": 1.47,
-      "ceil": 16.6,
-      "floor": 2.5,
-      "opto": 6.7,
-      "pown": 8.3,
-      "grade": 1.638,
-      "gpp_grade": 0.921,
+      "salary": 6200,
+      "fpts": 8.23,
+      "ppd": 1.33,
+      "ceil": 16.0,
+      "floor": 3.2,
+      "opto": 3.2,
+      "pown": 3.3,
+      "grade": 1.251,
+      "gpp_grade": 0.905,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 9,
-     "notes": "Priced right at his TE projection, but faces a Philadelphia defense allowing the fewest targets to tight ends."
+     "rank": 10,
+     "notes": "Route participation has dropped to 66% recently, and he projects below his TE3 salary in a tough passing environment."
     }
    ]
   },
   {
    "position": "DST",
    "players": [
-    {
-     "player_id": "18419",
-     "core_id": "8468",
-     "players": "Chicago Bears",
-     "pos": "DST",
-     "team": "CHI",
-     "opp": "MIA",
-     "schedule_id": "206714",
-     "dk_rank": null,
-     "fd_rank": 1,
-     "dk_slot": null,
-     "fd_slot": "CASH",
-     "slot": "CASH",
-     "site_only": "FD",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 4000,
-      "fpts": 10.75,
-      "ppd": 2.69,
-      "ceil": 17.2,
-      "floor": 5.4,
-      "opto": 6.1,
-      "pown": 8.1,
-      "grade": 1.333,
-      "gpp_grade": 0.597,
-      "injury": null
-     },
-     "fd": {
-      "salary": 5000,
-      "fpts": 10.75,
-      "ppd": 2.15,
-      "ceil": 17.2,
-      "floor": 5.4,
-      "opto": 7.7,
-      "pown": 14.1,
-      "grade": 1.423,
-      "gpp_grade": 0.684,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 1,
-     "notes": "Defense Ranked by Projections and Ownership"
-    },
     {
      "player_id": "18416",
      "core_id": "8464",
@@ -2174,24 +2287,73 @@
       "salary": 2600,
       "fpts": 7.53,
       "ppd": 2.9,
-      "ceil": 14.8,
+      "ceil": 15.0,
       "floor": 2.7,
       "opto": 11.4,
-      "pown": 15.3,
+      "pown": 13.5,
       "grade": 0.951,
-      "gpp_grade": 0.52,
+      "gpp_grade": 0.563,
       "injury": null
      },
      "fd": {
       "salary": 3200,
       "fpts": 7.53,
       "ppd": 2.35,
-      "ceil": 14.8,
+      "ceil": 15.0,
       "floor": 2.7,
       "opto": 12.5,
-      "pown": 12.9,
+      "pown": 12.3,
       "grade": 0.981,
-      "gpp_grade": 0.589,
+      "gpp_grade": 0.631,
+      "injury": null
+     },
+     "experts": [],
+     "expert_blurbs": [],
+     "num_experts": 0,
+     "rank": 1,
+     "notes": "Defense Ranked by Projections and Ownership"
+    },
+    {
+     "player_id": "18419",
+     "core_id": "8468",
+     "players": "Chicago Bears",
+     "pos": "DST",
+     "team": "CHI",
+     "opp": "MIA",
+     "schedule_id": "206714",
+     "dk_rank": 2,
+     "fd_rank": 1,
+     "dk_slot": "CASH",
+     "fd_slot": "CASH",
+     "slot": "CASH",
+     "site_only": null,
+     "core_dk": false,
+     "core_fd": false,
+     "saver_dk": false,
+     "saver_fd": false,
+     "injury": null,
+     "dk": {
+      "salary": 4000,
+      "fpts": 10.75,
+      "ppd": 2.69,
+      "ceil": 17.3,
+      "floor": 5.4,
+      "opto": 6.1,
+      "pown": 10.3,
+      "grade": 1.333,
+      "gpp_grade": 0.588,
+      "injury": null
+     },
+     "fd": {
+      "salary": 5000,
+      "fpts": 10.75,
+      "ppd": 2.15,
+      "ceil": 17.3,
+      "floor": 5.4,
+      "opto": 7.7,
+      "pown": 14.4,
+      "grade": 1.423,
+      "gpp_grade": 0.7,
       "injury": null
      },
      "experts": [],
@@ -2223,24 +2385,24 @@
       "salary": 3700,
       "fpts": 11.18,
       "ppd": 3.02,
-      "ceil": 18.7,
+      "ceil": 18.6,
       "floor": 5.0,
       "opto": 19.4,
-      "pown": 7.7,
+      "pown": 7.3,
       "grade": 2.365,
-      "gpp_grade": 1.029,
+      "gpp_grade": 1.008,
       "injury": null
      },
      "fd": {
       "salary": 4500,
       "fpts": 11.18,
       "ppd": 2.48,
-      "ceil": 18.7,
+      "ceil": 18.6,
       "floor": 5.0,
       "opto": 22.4,
-      "pown": 12.1,
+      "pown": 11.9,
       "grade": 2.388,
-      "gpp_grade": 1.106,
+      "gpp_grade": 1.082,
       "injury": null
      },
      "experts": [],
@@ -2257,7 +2419,7 @@
      "team": "LVR",
      "opp": "LAC",
      "schedule_id": "206715",
-     "dk_rank": 2,
+     "dk_rank": 3,
      "fd_rank": null,
      "dk_slot": "CASH",
      "fd_slot": null,
@@ -2275,9 +2437,9 @@
       "ceil": 14.0,
       "floor": 2.3,
       "opto": 3.7,
-      "pown": 8.7,
+      "pown": 8.3,
       "grade": 0.207,
-      "gpp_grade": 0.214,
+      "gpp_grade": 0.216,
       "injury": null
      },
      "fd": {
@@ -2287,64 +2449,15 @@
       "ceil": 14.0,
       "floor": 2.3,
       "opto": 2.4,
-      "pown": 5.9,
+      "pown": 4.9,
       "grade": -0.008,
-      "gpp_grade": 0.134,
+      "gpp_grade": 0.147,
       "injury": null
      },
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 4,
-     "notes": "Defense Ranked by Projections and Ownership"
-    },
-    {
-     "player_id": "18439",
-     "core_id": "8488",
-     "players": "Los Angeles Chargers",
-     "pos": "DST",
-     "team": "LAC",
-     "opp": "LVR",
-     "schedule_id": "206715",
-     "dk_rank": 3,
-     "fd_rank": null,
-     "dk_slot": "CASH",
-     "fd_slot": null,
-     "slot": "CASH",
-     "site_only": "DK",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 2300,
-      "fpts": 6.65,
-      "ppd": 2.89,
-      "ceil": 13.8,
-      "floor": 2.1,
-      "opto": 7.3,
-      "pown": 8.5,
-      "grade": 0.523,
-      "gpp_grade": 0.453,
-      "injury": null
-     },
-     "fd": {
-      "salary": 3500,
-      "fpts": 6.65,
-      "ppd": 1.9,
-      "ceil": 13.8,
-      "floor": 2.1,
-      "opto": 4.8,
-      "pown": 5.2,
-      "grade": 0.2,
-      "gpp_grade": 0.276,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 5,
      "notes": "Defense Ranked by Projections and Ownership"
     }
    ]
@@ -2367,7 +2480,7 @@
      {
       "depth": 1,
       "name": "Jonah Coleman",
-      "note": "16.7 proj \u00b7 $6,900 \u00b7 9% opto \u00b7 6% own"
+      "note": "16.7 proj \u00b7 $6,900 \u00b7 9% opto \u00b7 4% own"
      },
      {
       "depth": 2,
@@ -2382,7 +2495,7 @@
      {
       "depth": 1,
       "name": "Jaylen Waddle",
-      "note": "10.1 proj \u00b7 $5,400 \u00b7 3% opto \u00b7 2% own"
+      "note": "10.1 proj \u00b7 $5,400 \u00b7 3% opto \u00b7 1% own"
      },
      {
       "depth": 2,
@@ -2406,7 +2519,7 @@
      {
       "depth": 1,
       "name": "Evan Engram",
-      "note": "5.6 proj \u00b7 $2,900 \u00b7 2% opto \u00b7 1% own"
+      "note": "5.6 proj \u00b7 $2,900 \u00b7 2% opto \u00b7 2% own"
      },
      {
       "depth": 2,
@@ -2441,7 +2554,7 @@
      {
       "depth": 1,
       "name": "Breece Hall",
-      "note": "12.4 proj \u00b7 $6,200 \u00b7 2% opto \u00b7 2% own"
+      "note": "12.4 proj \u00b7 $6,200 \u00b7 2% opto \u00b7 1% own"
      },
      {
       "depth": 2,
@@ -2483,7 +2596,7 @@
      {
       "depth": 1,
       "name": "Mason Taylor",
-      "note": "5.5 proj \u00b7 $3,100 \u00b7 2% opto \u00b7 2% own"
+      "note": "5.5 proj \u00b7 $3,100 \u00b7 2% opto \u00b7 1% own"
      },
      {
       "depth": 2,
@@ -2519,7 +2632,7 @@
      {
       "depth": 1,
       "name": "Chuba Hubbard",
-      "note": "21.1 proj \u00b7 $7,200 \u00b7 26% opto \u00b7 33% own \u00b7 experts: Headchopper, Bobby Gomes, Davis Mattek, Jordan Vanek"
+      "note": "21.2 proj \u00b7 $7,200 \u00b7 26% opto \u00b7 31% own \u00b7 experts: Headchopper, Bobby Gomes, Davis Mattek, Jordan Vanek"
      },
      {
       "depth": 2,
@@ -2562,7 +2675,7 @@
      {
       "depth": 2,
       "name": "Tommy Tremble",
-      "note": "6.0 proj \u00b7 $2,900 \u00b7 3% opto \u00b7 2% own \u00b7 experts: Bobby Gomes, Davis Mattek"
+      "note": "6.0 proj \u00b7 $2,900 \u00b7 3% opto \u00b7 3% own \u00b7 experts: Bobby Gomes, Davis Mattek"
      },
      {
       "depth": 3,
@@ -2597,7 +2710,7 @@
      {
       "depth": 1,
       "name": "Travis Etienne",
-      "note": "10.2 proj \u00b7 $5,500 \u00b7 2% opto \u00b7 2% own"
+      "note": "10.3 proj \u00b7 $5,500 \u00b7 2% opto \u00b7 2% own"
      },
      {
       "depth": 2,
@@ -2622,7 +2735,7 @@
      {
       "depth": 3,
       "name": "Devaughn Vele",
-      "note": "7.3 proj \u00b7 $4,300 \u00b7 2% opto \u00b7 2% own"
+      "note": "7.4 proj \u00b7 $4,300 \u00b7 2% opto \u00b7 1% own"
      },
      {
       "depth": 4,
@@ -2676,7 +2789,7 @@
      {
       "depth": 1,
       "name": "Woody Marks",
-      "note": "13.1 proj \u00b7 $5,300 \u00b7 12% opto \u00b7 8% own"
+      "note": "13.2 proj \u00b7 $5,300 \u00b7 12% opto \u00b7 6% own"
      },
      {
       "depth": 2,
@@ -2691,7 +2804,7 @@
      {
       "depth": 1,
       "name": "Nico Collins",
-      "note": "15.2 proj \u00b7 $7,000 \u00b7 8% opto \u00b7 7% own"
+      "note": "15.2 proj \u00b7 $7,000 \u00b7 8% opto \u00b7 8% own"
      },
      {
       "depth": 2,
@@ -2718,7 +2831,7 @@
      {
       "depth": 1,
       "name": "Dalton Schultz",
-      "note": "6.2 proj \u00b7 $3,300 \u00b7 3% opto \u00b7 4% own"
+      "note": "6.2 proj \u00b7 $3,300 \u00b7 3% opto \u00b7 2% own"
      },
      {
       "depth": 2,
@@ -2776,12 +2889,12 @@
      {
       "depth": 1,
       "name": "Stefon Diggs",
-      "note": "13.7 proj \u00b7 $5,800 \u00b7 9% opto \u00b7 9% own"
+      "note": "13.7 proj \u00b7 $5,800 \u00b7 9% opto \u00b7 8% own"
      },
      {
       "depth": 2,
       "name": "Treylon Burks",
-      "note": "7.5 proj \u00b7 $4,300 \u00b7 2% opto \u00b7 4% own"
+      "note": "7.5 proj \u00b7 $4,300 \u00b7 2% opto \u00b7 2% own"
      },
      {
       "depth": 3,
@@ -2833,7 +2946,7 @@
      {
       "depth": 1,
       "name": "Jared Goff",
-      "note": "22.6 proj \u00b7 $6,600 \u00b7 15% opto \u00b7 21% own \u00b7 experts: Headchopper, Krayton"
+      "note": "22.6 proj \u00b7 $6,600 \u00b7 15% opto \u00b7 19% own \u00b7 experts: Headchopper, Krayton"
      }
     ],
     "RB": [
@@ -2854,12 +2967,12 @@
      {
       "depth": 1,
       "name": "Amon-Ra St. Brown",
-      "note": "21.8 proj \u00b7 $8,400 \u00b7 17% opto \u00b7 22% own"
+      "note": "21.9 proj \u00b7 $8,400 \u00b7 17% opto \u00b7 20% own"
      },
      {
       "depth": 2,
       "name": "Jameson Williams",
-      "note": "14.3 proj \u00b7 $6,200 \u00b7 11% opto \u00b7 10% own \u00b7 experts: Headchopper, Krayton"
+      "note": "14.3 proj \u00b7 $6,200 \u00b7 11% opto \u00b7 9% own \u00b7 experts: Headchopper, Krayton"
      },
      {
       "depth": 3,
@@ -2882,7 +2995,7 @@
      {
       "depth": 1,
       "name": "Sam LaPorta",
-      "note": "11.7 proj \u00b7 $4,700 \u00b7 11% opto \u00b7 16% own"
+      "note": "11.7 proj \u00b7 $4,700 \u00b7 11% opto \u00b7 13% own"
      },
      {
       "depth": 2,
@@ -2917,7 +3030,7 @@
      {
       "depth": 1,
       "name": "Tony Pollard",
-      "note": "17.6 proj \u00b7 $6,700 \u00b7 12% opto \u00b7 15% own"
+      "note": "17.6 proj \u00b7 $6,700 \u00b7 12% opto \u00b7 13% own"
      },
      {
       "depth": 2,
@@ -2932,7 +3045,7 @@
      {
       "depth": 1,
       "name": "Carnell Tate",
-      "note": "18.2 proj \u00b7 $6,500 \u00b7 29% opto \u00b7 26% own \u00b7 experts: Krayton, Davis Mattek, Jordan Vanek"
+      "note": "18.2 proj \u00b7 $6,500 \u00b7 29% opto \u00b7 34% own \u00b7 experts: Krayton, Davis Mattek, Jordan Vanek"
      },
      {
       "depth": 2,
@@ -2956,7 +3069,7 @@
      {
       "depth": 1,
       "name": "Gunnar Helm",
-      "note": "6.4 proj \u00b7 $3,000 \u00b7 5% opto \u00b7 4% own"
+      "note": "6.4 proj \u00b7 $3,000 \u00b7 5% opto \u00b7 3% own"
      },
      {
       "depth": 2,
@@ -2995,7 +3108,7 @@
      {
       "depth": 1,
       "name": "Bijan Robinson",
-      "note": "21.1 proj \u00b7 $7,700 \u00b7 20% opto \u00b7 27% own"
+      "note": "21.1 proj \u00b7 $7,700 \u00b7 20% opto \u00b7 24% own"
      },
      {
       "depth": 2,
@@ -3010,7 +3123,7 @@
      {
       "depth": 1,
       "name": "Drake London",
-      "note": "12.2 proj \u00b7 $6,700 \u00b7 1% opto \u00b7 4% own"
+      "note": "12.3 proj \u00b7 $6,700 \u00b7 1% opto \u00b7 3% own"
      },
      {
       "depth": 2,
@@ -3052,7 +3165,7 @@
      {
       "depth": 1,
       "name": "Atlanta Falcons",
-      "note": "7.5 proj \u00b7 $2,600 \u00b7 11% opto \u00b7 15% own"
+      "note": "7.5 proj \u00b7 $2,600 \u00b7 11% opto \u00b7 13% own"
      }
     ]
    }
@@ -3073,7 +3186,7 @@
      {
       "depth": 1,
       "name": "Dylan Sampson",
-      "note": "11.6 proj \u00b7 $4,900 \u00b7 6% opto \u00b7 7% own \u00b7 experts: Davis Mattek"
+      "note": "11.6 proj \u00b7 $4,900 \u00b7 6% opto \u00b7 6% own \u00b7 experts: Davis Mattek"
      },
      {
       "depth": 2,
@@ -3088,7 +3201,7 @@
      {
       "depth": 1,
       "name": "KC Concepcion",
-      "note": "9.4 proj \u00b7 $5,300 \u00b7 2% opto \u00b7 2% own"
+      "note": "9.4 proj \u00b7 $5,300 \u00b7 2% opto \u00b7 1% own"
      },
      {
       "depth": 2,
@@ -3134,7 +3247,7 @@
      {
       "depth": 1,
       "name": "Cleveland Browns",
-      "note": "7.9 proj \u00b7 $3,200 \u00b7 6% opto \u00b7 8% own"
+      "note": "7.9 proj \u00b7 $3,200 \u00b7 6% opto \u00b7 7% own"
      }
     ]
    }
@@ -3155,7 +3268,7 @@
      {
       "depth": 1,
       "name": "Jonathan Taylor",
-      "note": "17.2 proj \u00b7 $7,000 \u00b7 13% opto \u00b7 10% own"
+      "note": "17.2 proj \u00b7 $7,000 \u00b7 13% opto \u00b7 11% own"
      },
      {
       "depth": 2,
@@ -3170,7 +3283,7 @@
      {
       "depth": 1,
       "name": "Anthony Gould",
-      "note": "5.7 proj \u00b7 $3,300 \u00b7 2% opto \u00b7 0% own"
+      "note": "5.7 proj \u00b7 $3,300 \u00b7 2% opto \u00b7 1% own"
      },
      {
       "depth": 2,
@@ -3212,7 +3325,7 @@
      {
       "depth": 1,
       "name": "Indianapolis Colts",
-      "note": "6.5 proj \u00b7 $2,400 \u00b7 7% opto \u00b7 8% own"
+      "note": "6.5 proj \u00b7 $2,400 \u00b7 7% opto \u00b7 7% own"
      }
     ]
    }
@@ -3251,7 +3364,7 @@
      {
       "depth": 1,
       "name": "DeVonta Smith",
-      "note": "16.2 proj \u00b7 $6,900 \u00b7 14% opto \u00b7 21% own \u00b7 experts: Headchopper, Bobby Gomes, Davis Mattek"
+      "note": "16.2 proj \u00b7 $6,900 \u00b7 14% opto \u00b7 22% own \u00b7 experts: Headchopper, Bobby Gomes, Davis Mattek"
      },
      {
       "depth": 2,
@@ -3261,7 +3374,7 @@
      {
       "depth": 3,
       "name": "Darius Cooper",
-      "note": "7.1 proj \u00b7 $3,800 \u00b7 4% opto \u00b7 3% own"
+      "note": "7.1 proj \u00b7 $3,800 \u00b7 4% opto \u00b7 2% own"
      },
      {
       "depth": 4,
@@ -3276,7 +3389,7 @@
      {
       "depth": 1,
       "name": "Eli Stowers",
-      "note": "4.2 proj \u00b7 $2,600 \u00b7 2% opto \u00b7 1% own"
+      "note": "4.1 proj \u00b7 $2,600 \u00b7 2% opto \u00b7 1% own"
      },
      {
       "depth": 2,
@@ -3309,14 +3422,14 @@
      {
       "depth": 1,
       "name": "Jacoby Brissett",
-      "note": "16.4 proj \u00b7 $4,800 \u00b7 11% opto \u00b7 3% own \u00b7 experts: Bobby Gomes"
+      "note": "16.3 proj \u00b7 $4,800 \u00b7 11% opto \u00b7 3% own \u00b7 experts: Bobby Gomes"
      }
     ],
     "RB": [
      {
       "depth": 1,
       "name": "Derrick Henry",
-      "note": "16.1 proj \u00b7 $6,500 \u00b7 11% opto \u00b7 4% own"
+      "note": "16.1 proj \u00b7 $6,500 \u00b7 11% opto \u00b7 5% own"
      },
      {
       "depth": 2,
@@ -3331,7 +3444,7 @@
      {
       "depth": 1,
       "name": "Zay Flowers",
-      "note": "18.6 proj \u00b7 $7,400 \u00b7 25% opto \u00b7 15% own"
+      "note": "18.6 proj \u00b7 $7,400 \u00b7 25% opto \u00b7 17% own"
      },
      {
       "depth": 2,
@@ -3393,7 +3506,7 @@
      {
       "depth": 1,
       "name": "Bucky Irving",
-      "note": "20.1 proj \u00b7 $7,900 \u00b7 15% opto \u00b7 12% own"
+      "note": "20.1 proj \u00b7 $7,900 \u00b7 15% opto \u00b7 13% own"
      },
      {
       "depth": 2,
@@ -3408,7 +3521,7 @@
      {
       "depth": 1,
       "name": "Emeka Egbuka",
-      "note": "10.9 proj \u00b7 $5,200 \u00b7 6% opto \u00b7 5% own"
+      "note": "10.9 proj \u00b7 $5,200 \u00b7 6% opto \u00b7 4% own"
      },
      {
       "depth": 2,
@@ -3436,7 +3549,7 @@
      {
       "depth": 1,
       "name": "Cade Otton",
-      "note": "6.9 proj \u00b7 $3,200 \u00b7 5% opto \u00b7 4% own"
+      "note": "6.9 proj \u00b7 $3,200 \u00b7 5% opto \u00b7 3% own"
      },
      {
       "depth": 2,
@@ -3475,7 +3588,7 @@
      {
       "depth": 1,
       "name": "Kyle Monangai",
-      "note": "17.3 proj \u00b7 $5,600 \u00b7 4% opto \u00b7 17% own \u00b7 experts: Krayton, EBeimfohr"
+      "note": "17.4 proj \u00b7 $5,600 \u00b7 4% opto \u00b7 22% own \u00b7 experts: Headchopper, Krayton, EBeimfohr"
      },
      {
       "depth": 2,
@@ -3490,12 +3603,12 @@
      {
       "depth": 1,
       "name": "Luther Burden",
-      "note": "13.1 proj \u00b7 $6,000 \u00b7 5% opto \u00b7 11% own \u00b7 experts: Jordan Vanek"
+      "note": "13.1 proj \u00b7 $6,000 \u00b7 5% opto \u00b7 10% own \u00b7 experts: Jordan Vanek"
      },
      {
       "depth": 2,
       "name": "Rome Odunze",
-      "note": "12.7 proj \u00b7 $5,700 \u00b7 6% opto \u00b7 8% own \u00b7 experts: Krayton"
+      "note": "12.7 proj \u00b7 $5,700 \u00b7 6% opto \u00b7 9% own \u00b7 experts: Krayton"
      },
      {
       "depth": 3,
@@ -3528,7 +3641,7 @@
      {
       "depth": 1,
       "name": "Chicago Bears",
-      "note": "10.8 proj \u00b7 $4,000 \u00b7 6% opto \u00b7 8% own"
+      "note": "10.8 proj \u00b7 $4,000 \u00b7 6% opto \u00b7 10% own"
      }
     ]
    }
@@ -3564,12 +3677,12 @@
      {
       "depth": 1,
       "name": "Caleb Douglas",
-      "note": "10.6 proj \u00b7 $4,400 \u00b7 8% opto \u00b7 8% own"
+      "note": "10.5 proj \u00b7 $4,400 \u00b7 8% opto \u00b7 7% own"
      },
      {
       "depth": 2,
       "name": "Chris Bell",
-      "note": "6.0 proj \u00b7 $3,400 \u00b7 2% opto \u00b7 0% own"
+      "note": "6.0 proj \u00b7 $3,400 \u00b7 2% opto \u00b7 1% own"
      },
      {
       "depth": 3,
@@ -3588,7 +3701,7 @@
      {
       "depth": 1,
       "name": "Greg Dulcich",
-      "note": "6.9 proj \u00b7 $3,400 \u00b7 3% opto \u00b7 1% own"
+      "note": "6.9 proj \u00b7 $3,400 \u00b7 3% opto \u00b7 2% own"
      },
      {
       "depth": 2,
@@ -3639,12 +3752,12 @@
      {
       "depth": 1,
       "name": "Ja'Marr Chase",
-      "note": "21.0 proj \u00b7 $8,300 \u00b7 18% opto \u00b7 14% own"
+      "note": "21.1 proj \u00b7 $8,300 \u00b7 18% opto \u00b7 14% own"
      },
      {
       "depth": 2,
       "name": "Tee Higgins",
-      "note": "14.6 proj \u00b7 $7,300 \u00b7 3% opto \u00b7 4% own"
+      "note": "14.6 proj \u00b7 $7,300 \u00b7 3% opto \u00b7 3% own"
      },
      {
       "depth": 3,
@@ -3699,14 +3812,14 @@
      {
       "depth": 1,
       "name": "Patrick Mahomes",
-      "note": "20.4 proj \u00b7 $6,100 \u00b7 9% opto \u00b7 14% own"
+      "note": "20.4 proj \u00b7 $6,100 \u00b7 9% opto \u00b7 13% own"
      }
     ],
     "RB": [
      {
       "depth": 1,
       "name": "Kenneth Walker III",
-      "note": "20.5 proj \u00b7 $8,200 \u00b7 11% opto \u00b7 8% own \u00b7 experts: Krayton"
+      "note": "20.6 proj \u00b7 $8,200 \u00b7 11% opto \u00b7 8% own \u00b7 experts: Krayton"
      },
      {
       "depth": 2,
@@ -3744,7 +3857,7 @@
      {
       "depth": 1,
       "name": "Travis Kelce",
-      "note": "11.2 proj \u00b7 $5,200 \u00b7 7% opto \u00b7 13% own \u00b7 experts: Bobby Gomes"
+      "note": "11.2 proj \u00b7 $5,200 \u00b7 7% opto \u00b7 11% own \u00b7 experts: Bobby Gomes"
      },
      {
       "depth": 2,
@@ -3798,7 +3911,7 @@
      {
       "depth": 1,
       "name": "Ladd McConkey",
-      "note": "12.6 proj \u00b7 $5,100 \u00b7 12% opto \u00b7 13% own \u00b7 experts: Bobby Gomes, EBeimfohr"
+      "note": "12.6 proj \u00b7 $5,100 \u00b7 12% opto \u00b7 14% own \u00b7 experts: Bobby Gomes, EBeimfohr"
      },
      {
       "depth": 2,
@@ -3825,7 +3938,7 @@
      {
       "depth": 1,
       "name": "David Njoku",
-      "note": "6.3 proj \u00b7 $2,700 \u00b7 6% opto \u00b7 5% own"
+      "note": "6.3 proj \u00b7 $2,700 \u00b7 6% opto \u00b7 3% own"
      },
      {
       "depth": 2,
@@ -3840,7 +3953,7 @@
      {
       "depth": 1,
       "name": "Los Angeles Chargers",
-      "note": "6.7 proj \u00b7 $2,300 \u00b7 7% opto \u00b7 9% own"
+      "note": "6.7 proj \u00b7 $2,300 \u00b7 7% opto \u00b7 7% own"
      }
     ]
    }
@@ -3855,14 +3968,14 @@
      {
       "depth": 1,
       "name": "Fernando Mendoza",
-      "note": "17.5 proj \u00b7 $5,100 \u00b7 4% opto \u00b7 3% own \u00b7 experts: Headchopper"
+      "note": "17.5 proj \u00b7 $5,100 \u00b7 4% opto \u00b7 2% own \u00b7 experts: Headchopper"
      }
     ],
     "RB": [
      {
       "depth": 1,
       "name": "Ashton Jeanty",
-      "note": "14.9 proj \u00b7 $5,900 \u00b7 11% opto \u00b7 8% own \u00b7 experts: EBeimfohr, Davis Mattek, Jordan Vanek"
+      "note": "14.9 proj \u00b7 $5,900 \u00b7 11% opto \u00b7 7% own \u00b7 experts: EBeimfohr, Davis Mattek, Jordan Vanek"
      },
      {
       "depth": 2,
@@ -3903,12 +4016,12 @@
      {
       "depth": 1,
       "name": "Brock Bowers",
-      "note": "14.7 proj \u00b7 $6,800 \u00b7 7% opto \u00b7 7% own \u00b7 experts: Krayton, EBeimfohr, Davis Mattek"
+      "note": "14.7 proj \u00b7 $6,800 \u00b7 7% opto \u00b7 6% own \u00b7 experts: Krayton, EBeimfohr, Davis Mattek"
      },
      {
       "depth": 2,
       "name": "Michael Mayer",
-      "note": "6.4 proj \u00b7 $3,300 \u00b7 3% opto \u00b7 3% own"
+      "note": "6.4 proj \u00b7 $3,300 \u00b7 3% opto \u00b7 4% own"
      },
      {
       "depth": 3,
@@ -3943,7 +4056,7 @@
      {
       "depth": 1,
       "name": "Blake Corum",
-      "note": "17.2 proj \u00b7 $6,800 \u00b7 12% opto \u00b7 17% own"
+      "note": "17.2 proj \u00b7 $6,800 \u00b7 12% opto \u00b7 15% own"
      },
      {
       "depth": 2,
@@ -3958,7 +4071,7 @@
      {
       "depth": 1,
       "name": "Konata Mumpfield",
-      "note": "10.7 proj \u00b7 $4,500 \u00b7 7% opto \u00b7 6% own"
+      "note": "10.7 proj \u00b7 $4,500 \u00b7 7% opto \u00b7 8% own"
      },
      {
       "depth": 2,
@@ -3986,7 +4099,7 @@
      {
       "depth": 2,
       "name": "Colby Parkinson",
-      "note": "7.6 proj \u00b7 $3,700 \u00b7 3% opto \u00b7 2% own"
+      "note": "7.6 proj \u00b7 $3,700 \u00b7 3% opto \u00b7 1% own"
      },
      {
       "depth": 3,
@@ -4015,14 +4128,14 @@
      {
       "depth": 1,
       "name": "Brock Purdy",
-      "note": "20.5 proj \u00b7 $7,000 \u00b7 1% opto \u00b7 4% own"
+      "note": "20.5 proj \u00b7 $7,000 \u00b7 1% opto \u00b7 3% own"
      }
     ],
     "RB": [
      {
       "depth": 1,
       "name": "Christian McCaffrey",
-      "note": "20.1 proj \u00b7 $8,600 \u00b7 6% opto \u00b7 7% own"
+      "note": "20.0 proj \u00b7 $8,600 \u00b7 6% opto \u00b7 7% own"
      },
      {
       "depth": 2,
@@ -4045,7 +4158,7 @@
      {
       "depth": 2,
       "name": "Keenan Allen",
-      "note": "8.2 proj \u00b7 $4,800 \u00b7 2% opto \u00b7 4% own"
+      "note": "8.2 proj \u00b7 $4,800 \u00b7 2% opto \u00b7 2% own"
      },
      {
       "depth": 3,
@@ -4072,7 +4185,7 @@
      {
       "depth": 1,
       "name": "George Kittle",
-      "note": "12.6 proj \u00b7 $6,500 \u00b7 3% opto \u00b7 3% own"
+      "note": "12.5 proj \u00b7 $6,500 \u00b7 3% opto \u00b7 5% own"
      },
      {
       "depth": 2,
@@ -4150,7 +4263,7 @@
      {
       "depth": 1,
       "name": "Isaiah Likely",
-      "note": "10.5 proj \u00b7 $5,900 \u00b7 1% opto \u00b7 1% own"
+      "note": "10.5 proj \u00b7 $5,900 \u00b7 1% opto \u00b7 3% own"
      },
      {
       "depth": 2,
@@ -4185,7 +4298,7 @@
      {
       "depth": 1,
       "name": "Zach Charbonnet",
-      "note": "16.7 proj \u00b7 $6,400 \u00b7 11% opto \u00b7 19% own \u00b7 experts: Bobby Gomes"
+      "note": "16.6 proj \u00b7 $6,400 \u00b7 11% opto \u00b7 14% own \u00b7 experts: Bobby Gomes"
      },
      {
       "depth": 2,
@@ -4238,7 +4351,7 @@
      {
       "depth": 1,
       "name": "Seattle Seahawks",
-      "note": "11.2 proj \u00b7 $3,700 \u00b7 19% opto \u00b7 8% own"
+      "note": "11.2 proj \u00b7 $3,700 \u00b7 19% opto \u00b7 7% own"
      }
     ]
    }
@@ -4318,9 +4431,9 @@
    "pos": "WR",
    "status": "Q",
    "dk_salary": 6300,
-   "dk_proj": 12.32,
+   "dk_proj": 12.3,
    "fd_salary": 6900,
-   "fd_proj": 10.4
+   "fd_proj": 10.39
   },
   {
    "name": "Chris Godwin",
