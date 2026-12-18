@@ -1,10 +1,11 @@
 {
  "title": "NFL Sunday Best",
- "updated": "2026-12-18T18:29",
+ "updated": "2026-12-18T18:30",
  "slate_ids": {
   "draftkings": "158320",
   "fanduel": "137994"
  },
+ "slate_label": "Saturday main slate",
  "sites": [
   "DK",
   "FD"
@@ -25,10 +26,11 @@
      "team": "CHI",
      "opp": "BUF",
      "schedule_id": "215480",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -77,7 +79,6 @@
       }
      ],
      "num_experts": 4,
-     "rank": 1,
      "notes": "Outside a soft midseason QB stretch, Buffalo has allowed 296 passing yards and 2.6 passing TDS per game."
     },
     {
@@ -88,10 +89,11 @@
      "team": "SEA",
      "opp": "PHI",
      "schedule_id": "215479",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -143,7 +145,6 @@
       }
      ],
      "num_experts": 3,
-     "rank": 2,
      "notes": "Faces an Eagles defense allowing the most schedule-adjusted QB points over five weeks, though pass volume carries blowout risk."
     },
     {
@@ -154,10 +155,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -192,7 +194,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
      "notes": "Commands the QB1 salary and projects as QB1 in a home matchup with Chicago."
     },
     {
@@ -203,10 +204,11 @@
      "team": "PHI",
      "opp": "SEA",
      "schedule_id": "215479",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -241,7 +243,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 4,
      "notes": "Draws a tough passing spot against a Seattle defense allowing the 2nd-fewest WR yards over the last four weeks."
     }
    ]
@@ -257,10 +258,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": true,
@@ -317,7 +319,6 @@
       }
      ],
      "num_experts": 4,
-     "rank": 1,
      "notes": "Controls Buffalo's backfield and owns 53% of carries inside the 10 over the last month against a leaky Bears run defense."
     },
     {
@@ -328,10 +329,11 @@
      "team": "SEA",
      "opp": "PHI",
      "schedule_id": "215479",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -371,7 +373,6 @@
      ],
      "expert_blurbs": [],
      "num_experts": 4,
-     "rank": 2,
      "notes": "Handles 72% of Seattle's goal-line carries recently, though Philly allows the 3rd-fewest RB targets."
     },
     {
@@ -382,10 +383,11 @@
      "team": "CHI",
      "opp": "BUF",
      "schedule_id": "215480",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -428,7 +430,6 @@
       }
      ],
      "num_experts": 2,
-     "rank": 3,
      "notes": "Faces a Buffalo defense allowing the 3rd-most RB targets this season, giving him strong receiving script appeal."
     },
     {
@@ -439,10 +440,11 @@
      "team": "SEA",
      "opp": "PHI",
      "schedule_id": "215479",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 5,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -477,7 +479,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 4,
      "notes": "Projects slightly ahead of his RB7 salary, though Philadelphia allows the 3rd-fewest RB targets."
     },
     {
@@ -488,10 +489,11 @@
      "team": "CHI",
      "opp": "BUF",
      "schedule_id": "215480",
+     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -526,7 +528,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 5,
      "notes": "Owns 86% of Chicago's goal-line carries lately and faces a Buffalo defense allowing the 3rd-most RB targets."
     },
     {
@@ -537,10 +538,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 6,
      "dk_rank": 6,
      "fd_rank": 6,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -575,7 +577,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 6,
      "notes": "Projects slightly ahead of his RB8 salary in Buffalo's backfield against Chicago."
     },
     {
@@ -586,10 +587,11 @@
      "team": "PHI",
      "opp": "SEA",
      "schedule_id": "215479",
+     "rank": 7,
      "dk_rank": 7,
      "fd_rank": 7,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -624,7 +626,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 7,
      "notes": "Projects slightly ahead of his RB9 salary, but faces a Seattle front allowing the fewest RB rushing yards lately."
     },
     {
@@ -635,10 +636,11 @@
      "team": "PHI",
      "opp": "SEA",
      "schedule_id": "215479",
+     "rank": 8,
      "dk_rank": 8,
      "fd_rank": 8,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -673,7 +675,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 8,
      "notes": "Projects below his RB6 salary in a tough matchup against a Seattle run defense allowing the fewest RB rushing yards lately."
     }
    ]
@@ -689,10 +690,11 @@
      "team": "SEA",
      "opp": "PHI",
      "schedule_id": "215479",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": true,
@@ -738,7 +740,6 @@
       }
      ],
      "num_experts": 5,
-     "rank": 1,
      "notes": "Commands a 67% air-yards share lately against a Philadelphia secondary allowing the 3rd-most WR yards over the last month."
     },
     {
@@ -749,10 +750,11 @@
      "team": "CHI",
      "opp": "BUF",
      "schedule_id": "215480",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -804,7 +806,6 @@
       }
      ],
      "num_experts": 3,
-     "rank": 2,
      "notes": "Thrives against man coverage and the blitz, facing a Buffalo defense ranking 8th in man rate and 5th in blitz rate lately."
     },
     {
@@ -815,10 +816,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 5,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -853,7 +855,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
      "notes": "Draws a Chicago secondary that has allowed the most targets to wide receivers over the last four weeks."
     },
     {
@@ -864,10 +865,11 @@
      "team": "CHI",
      "opp": "BUF",
      "schedule_id": "215480",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -904,7 +906,6 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "rank": 4,
      "notes": "Commands 40% of Chicago's red-zone targets over the last four games while running hot on efficiency."
     },
     {
@@ -915,10 +916,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -960,7 +962,6 @@
       }
      ],
      "num_experts": 1,
-     "rank": 5,
      "notes": "Draws a 29% red-zone target share lately against a Chicago defense allowing the most WR targets over the last month."
     },
     {
@@ -971,10 +972,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 6,
      "dk_rank": 6,
      "fd_rank": 6,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1021,57 +1023,7 @@
       }
      ],
      "num_experts": 2,
-     "rank": 6,
      "notes": "Played 79% of snaps last week and leads Buffalo in deep targets against a Bears defense allowing the most WR targets lately."
-    },
-    {
-     "player_id": "3503821",
-     "core_id": "86684",
-     "players": "Britain Covey",
-     "pos": "WR",
-     "team": "PHI",
-     "opp": "SEA",
-     "schedule_id": "215479",
-     "dk_rank": null,
-     "fd_rank": 7,
-     "dk_slot": null,
-     "fd_slot": "GPP",
-     "slot": "GPP",
-     "site_only": "FD",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": true,
-     "injury": null,
-     "dk": {
-      "salary": 3000,
-      "fpts": 3.01,
-      "ppd": 1.0,
-      "ceil": 8.3,
-      "floor": 0.0,
-      "opto": 5.6,
-      "pown": 1.7,
-      "grade": -0.532,
-      "gpp_grade": -0.143,
-      "injury": null
-     },
-     "fd": {
-      "salary": 4200,
-      "fpts": 2.32,
-      "ppd": 0.55,
-      "ceil": 6.4,
-      "floor": 0.0,
-      "opto": 8.4,
-      "pown": 1.0,
-      "grade": -0.487,
-      "gpp_grade": -0.17,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 7,
-     "notes": "Faces a difficult matchup against a Seattle secondary allowing the 2nd-fewest WR receiving yards over the last four weeks."
     },
     {
      "player_id": "37050",
@@ -1081,16 +1033,17 @@
      "team": "SEA",
      "opp": "PHI",
      "schedule_id": "215479",
+     "rank": 7,
      "dk_rank": 7,
      "fd_rank": null,
-     "dk_slot": "GPP",
+     "dk_slot": null,
      "fd_slot": null,
      "slot": "GPP",
-     "site_only": "DK",
+     "site_only": null,
      "core_dk": false,
      "core_fd": false,
      "saver_dk": true,
-     "saver_fd": false,
+     "saver_fd": true,
      "injury": null,
      "dk": {
       "salary": 4100,
@@ -1121,7 +1074,6 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "rank": 8,
      "notes": "Route participation has dipped to 59% lately, though Philadelphia has allowed the 2nd-most WR targets this season."
     },
     {
@@ -1132,10 +1084,11 @@
      "team": "CHI",
      "opp": "BUF",
      "schedule_id": "215480",
+     "rank": 8,
      "dk_rank": 8,
      "fd_rank": 8,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1170,7 +1123,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 9,
      "notes": "Air-yards share has risen to 18% lately, outpacing his WR18 salary rank in Buffalo."
     }
    ]
@@ -1186,10 +1138,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1231,7 +1184,6 @@
       }
      ],
      "num_experts": 1,
-     "rank": 1,
      "notes": "Holds a 15% target share and 10 red-zone targets, giving him touchdown upside despite Chicago's solid TE coverage."
     },
     {
@@ -1242,10 +1194,11 @@
      "team": "SEA",
      "opp": "PHI",
      "schedule_id": "215479",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1287,7 +1240,6 @@
       }
      ],
      "num_experts": 1,
-     "rank": 2,
      "notes": "Holds 11 red-zone targets as a touchdown-dependent option against an Eagles defense allowing the 2nd-fewest TE targets."
     },
     {
@@ -1298,10 +1250,11 @@
      "team": "CHI",
      "opp": "BUF",
      "schedule_id": "215480",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1343,7 +1296,6 @@
       }
      ],
      "num_experts": 1,
-     "rank": 3,
      "notes": "Snap share has jumped to 77% and route rate to 43% over the last month as his tight end role expands."
     },
     {
@@ -1354,10 +1306,11 @@
      "team": "PHI",
      "opp": "SEA",
      "schedule_id": "215479",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1392,7 +1345,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 4,
      "notes": "Projects slightly ahead of his TE6 salary in Philadelphia's tight end group against Seattle."
     },
     {
@@ -1403,10 +1355,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 5,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1441,253 +1394,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 5,
      "notes": "Projects slightly above his TE5 salary as Buffalo's secondary tight end against Chicago."
-    },
-    {
-     "player_id": "6227718",
-     "core_id": "137869",
-     "players": "Qadir Ismail",
-     "pos": "TE",
-     "team": "CHI",
-     "opp": "BUF",
-     "schedule_id": "215480",
-     "dk_rank": null,
-     "fd_rank": 6,
-     "dk_slot": null,
-     "fd_slot": "GPP",
-     "slot": "GPP",
-     "site_only": "FD",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": true,
-     "injury": null,
-     "dk": {
-      "salary": 2500,
-      "fpts": 1.62,
-      "ppd": 0.65,
-      "ceil": 1.6,
-      "floor": 1.6,
-      "opto": 2.0,
-      "pown": 5.7,
-      "grade": -0.497,
-      "gpp_grade": -0.342,
-      "injury": null
-     },
-     "fd": {
-      "salary": 4000,
-      "fpts": 1.33,
-      "ppd": 0.33,
-      "ceil": 1.3,
-      "floor": 1.3,
-      "opto": 2.2,
-      "pown": 1.3,
-      "grade": -0.435,
-      "gpp_grade": -0.263,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 6,
-     "notes": "Projects well ahead of his TE13 salary as a depth tight end option for Chicago against Buffalo."
-    },
-    {
-     "player_id": "36986",
-     "core_id": "33331",
-     "players": "Eric Saubert",
-     "pos": "TE",
-     "team": "SEA",
-     "opp": "PHI",
-     "schedule_id": "215479",
-     "dk_rank": 6,
-     "fd_rank": 7,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
-     "slot": "GPP",
-     "site_only": null,
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": true,
-     "saver_fd": true,
-     "injury": null,
-     "dk": {
-      "salary": 2500,
-      "fpts": 1.73,
-      "ppd": 0.69,
-      "ceil": 1.7,
-      "floor": 1.7,
-      "opto": 3.6,
-      "pown": 4.2,
-      "grade": -0.44,
-      "gpp_grade": -0.309,
-      "injury": null
-     },
-     "fd": {
-      "salary": 4200,
-      "fpts": 1.39,
-      "ppd": 0.33,
-      "ceil": 1.4,
-      "floor": 1.4,
-      "opto": 3.0,
-      "pown": 3.0,
-      "grade": -0.46,
-      "gpp_grade": -0.283,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 7,
-     "notes": "Projects ahead of his TE9 salary, though Philadelphia has allowed the 2nd-fewest TE targets this season."
-    },
-    {
-     "player_id": "12305562",
-     "core_id": "264044",
-     "players": "Hayden Large",
-     "pos": "TE",
-     "team": "CHI",
-     "opp": "BUF",
-     "schedule_id": "215480",
-     "dk_rank": null,
-     "fd_rank": 8,
-     "dk_slot": null,
-     "fd_slot": "GPP",
-     "slot": "GPP",
-     "site_only": "FD",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": false,
-     "saver_fd": true,
-     "injury": "Q",
-     "dk": {
-      "salary": 2500,
-      "fpts": 1.12,
-      "ppd": 0.45,
-      "ceil": 1.1,
-      "floor": 1.1,
-      "opto": 0.9,
-      "pown": 2.5,
-      "grade": -1.658,
-      "gpp_grade": -0.346,
-      "injury": "Q"
-     },
-     "fd": {
-      "salary": 4000,
-      "fpts": 0.86,
-      "ppd": 0.22,
-      "ceil": 0.9,
-      "floor": 0.9,
-      "opto": 2.3,
-      "pown": 0.0,
-      "grade": -1.583,
-      "gpp_grade": -0.3,
-      "injury": "Q"
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 8,
-     "notes": "Projects ahead of his TE12 salary in Chicago's tight end rotation, though he enters with a questionable tag."
-    },
-    {
-     "player_id": "3491869",
-     "core_id": "54010",
-     "players": "Grant Calcaterra",
-     "pos": "TE",
-     "team": "PHI",
-     "opp": "SEA",
-     "schedule_id": "215479",
-     "dk_rank": 7,
-     "fd_rank": null,
-     "dk_slot": "GPP",
-     "fd_slot": null,
-     "slot": "GPP",
-     "site_only": "DK",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": true,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 2500,
-      "fpts": 0.95,
-      "ppd": 0.38,
-      "ceil": 0.9,
-      "floor": 0.9,
-      "opto": 1.3,
-      "pown": 0.0,
-      "grade": -0.699,
-      "gpp_grade": -0.326,
-      "injury": null
-     },
-     "fd": {
-      "salary": 4100,
-      "fpts": 0.75,
-      "ppd": 0.18,
-      "ceil": 0.8,
-      "floor": 0.8,
-      "opto": 2.5,
-      "pown": 0.0,
-      "grade": -0.644,
-      "gpp_grade": -0.314,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 9,
-     "notes": "Projects behind his TE8 salary in a crowded Philadelphia tight end group facing Seattle."
-    },
-    {
-     "player_id": "8281271",
-     "core_id": "133215",
-     "players": "Nick Kallerup",
-     "pos": "TE",
-     "team": "SEA",
-     "opp": "PHI",
-     "schedule_id": "215479",
-     "dk_rank": 8,
-     "fd_rank": null,
-     "dk_slot": "GPP",
-     "fd_slot": null,
-     "slot": "GPP",
-     "site_only": "DK",
-     "core_dk": false,
-     "core_fd": false,
-     "saver_dk": true,
-     "saver_fd": false,
-     "injury": null,
-     "dk": {
-      "salary": 2500,
-      "fpts": 0.91,
-      "ppd": 0.36,
-      "ceil": 0.9,
-      "floor": 0.9,
-      "opto": 1.6,
-      "pown": 0.0,
-      "grade": -0.705,
-      "gpp_grade": -0.33,
-      "injury": null
-     },
-     "fd": {
-      "salary": 4000,
-      "fpts": 0.73,
-      "ppd": 0.18,
-      "ceil": 0.7,
-      "floor": 0.7,
-      "opto": 2.0,
-      "pown": 0.0,
-      "grade": -0.63,
-      "gpp_grade": -0.315,
-      "injury": null
-     },
-     "experts": [],
-     "expert_blurbs": [],
-     "num_experts": 0,
-     "rank": 10,
-     "notes": "Projects behind his TE10 salary against a Philadelphia defense allowing the 2nd-fewest TE targets."
     }
    ]
   },
@@ -1702,10 +1409,11 @@
      "team": "SEA",
      "opp": "PHI",
      "schedule_id": "215479",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1752,7 +1460,6 @@
       }
      ],
      "num_experts": 2,
-     "rank": 1,
      "notes": "Defense Ranked by Projections and Ownership"
     },
     {
@@ -1763,10 +1470,11 @@
      "team": "PHI",
      "opp": "SEA",
      "schedule_id": "215479",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1803,7 +1511,6 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "rank": 2,
      "notes": "Defense Ranked by Projections and Ownership"
     },
     {
@@ -1814,10 +1521,11 @@
      "team": "BUF",
      "opp": "CHI",
      "schedule_id": "215480",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1852,7 +1560,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
      "notes": "Defense Ranked by Projections and Ownership"
     }
    ]
@@ -1861,9 +1568,9 @@
  "lineups": {
   "PHI": {
    "opponent": "SEA",
-   "spread": null,
-   "total": null,
-   "favourite": null,
+   "spread": 11.5,
+   "total": 38.5,
+   "favourite": "SEA",
    "positions": {
     "QB": [
      {
@@ -1935,9 +1642,9 @@
   },
   "SEA": {
    "opponent": "PHI",
-   "spread": null,
-   "total": null,
-   "favourite": null,
+   "spread": 11.5,
+   "total": 38.5,
+   "favourite": "SEA",
    "positions": {
     "QB": [
      {
@@ -2009,9 +1716,9 @@
   },
   "BUF": {
    "opponent": "CHI",
-   "spread": null,
-   "total": null,
-   "favourite": null,
+   "spread": 3.0,
+   "total": 56.5,
+   "favourite": "BUF",
    "positions": {
     "QB": [
      {
@@ -2083,9 +1790,9 @@
   },
   "CHI": {
    "opponent": "BUF",
-   "spread": null,
-   "total": null,
-   "favourite": null,
+   "spread": 3.0,
+   "total": 56.5,
+   "favourite": "BUF",
    "positions": {
     "QB": [
      {
@@ -2186,70 +1893,16 @@
  ],
  "games": [
   {
-   "fav": "WAS",
-   "dog": "ATL",
-   "spread": 5.5,
-   "total": 41.5
+   "fav": "SEA",
+   "dog": "PHI",
+   "spread": 11.5,
+   "total": 38.5
   },
   {
-   "fav": "GBP",
-   "dog": "MIA",
-   "spread": 14.0,
-   "total": 42.5
-  },
-  {
-   "fav": "CIN",
-   "dog": "CAR",
-   "spread": 3.5,
-   "total": 55.5
-  },
-  {
-   "fav": "NYG",
-   "dog": "CLE",
+   "fav": "BUF",
+   "dog": "CHI",
    "spread": 3.0,
-   "total": 41.5
-  },
-  {
-   "fav": "HOU",
-   "dog": "JAC",
-   "spread": 3.5,
-   "total": 40.5
-  },
-  {
-   "fav": "IND",
-   "dog": "TEN",
-   "spread": 1.5,
-   "total": 48.5
-  },
-  {
-   "fav": "TBB",
-   "dog": "NOS",
-   "spread": 6.5,
-   "total": 42.5
-  },
-  {
-   "fav": "PIT",
-   "dog": "BAL",
-   "spread": 2.5,
-   "total": 39.5
-  },
-  {
-   "fav": "NYJ",
-   "dog": "ARI",
-   "spread": 5.5,
-   "total": 43.5
-  },
-  {
-   "fav": "LAR",
-   "dog": "DAL",
-   "spread": 3.5,
-   "total": 51.5
-  },
-  {
-   "fav": "DEN",
-   "dog": "LVR",
-   "spread": 7.0,
-   "total": 45.5
+   "total": 56.5
   }
  ]
 }
