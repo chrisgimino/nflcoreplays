@@ -358,7 +358,7 @@ async function load() {
   try { const r = await fetch("nfl_sundaybest.json?t=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw r.status; S.D = await r.json(); }
   catch (e) { $("main").innerHTML = `<div class="empty">This week's slate isn't available yet.</div>`; return; }
   const D = S.D, g = D.games || [];
-  $("sub").innerHTML = `Sunday main slate${g.length ? ` · <b>${g.length}</b> games` : ""}`;
+  $("sub").innerHTML = `${esc(D.slate_label || "Main slate")}${g.length ? ` · <b>${g.length}</b> games` : ""}`;
   const u = new Date(D.updated);
   $("upd").innerHTML = `<span class="dot"></span>Updated <b>${isNaN(u) ? "" : u.toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", hour: "numeric", minute: "2-digit" }) + " ET"}</b>`;
   const first = rows().find(r => r.core_dk || r.core_fd) || rows()[0];
