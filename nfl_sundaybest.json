@@ -1,6 +1,6 @@
 {
  "title": "NFL Sunday Best",
- "updated": "2026-12-20T09:01",
+ "updated": "2026-12-20T09:03",
  "slate_ids": {
   "draftkings": "157983",
   "fanduel": "138000"
@@ -78,7 +78,7 @@
      ],
      "num_experts": 3,
      "rank": 1,
-     "notes": "Has 22 rushes over two starts and faces a Tennessee defense allowing the most passing yards and QB fantasy points."
+     "notes": "Has 22 carries in recent starts against a Tennessee defense allowing the most fantasy points and 7 rushing TDS to QBs."
     },
     {
      "player_id": "1844126",
@@ -129,7 +129,7 @@
      "expert_blurbs": [],
      "num_experts": 1,
      "rank": 2,
-     "notes": "Faces a Carolina pass defense that has allowed the most wide receiver yards over the last four weeks."
+     "notes": "Faces a Carolina defense allowing the most WR yards over the last 4 weeks while leading an offense with a 29.5 implied total."
     },
     {
      "player_id": "1844276",
@@ -186,7 +186,7 @@
      ],
      "num_experts": 2,
      "rank": 3,
-     "notes": "Faces a Miami pass-funnel defense with Green Bay struggling on the ground, while priced well below his positional projection."
+     "notes": "Miami's pass-funnel defense and Green Bay's stalled run game should lift his pass volume from 30.5 attempts per game."
     },
     {
      "player_id": "328157",
@@ -242,7 +242,7 @@
      ],
      "num_experts": 1,
      "rank": 4,
-     "notes": "Pass volume jumped to 38.2 attempts recently against a Saints defense that has allowed 23 passing touchdowns."
+     "notes": "Pass attempts climbed to 38.2 per game recently with Bucky Irving out, facing a Saints defense that has allowed 23 passing TDS."
     },
     {
      "player_id": "4687580",
@@ -293,7 +293,7 @@
      "expert_blurbs": [],
      "num_experts": 1,
      "rank": 5,
-     "notes": "Production of 21.1 points per game has outpaced 14.1 expected, and trailing script should keep pass volume steady."
+     "notes": "Produced 21.1 points per game recently on 14.1 expected, and trailing script should keep pass volume high."
     },
     {
      "player_id": "8217535",
@@ -342,7 +342,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 6,
-     "notes": "Efficiency of 23.6 points per game has outrun 14.3 expected usage recently in a tight division matchup."
+     "notes": "Scored 23.6 points per game recently on 14.3 points of usage, outproducing his opportunity entering a division matchup."
     },
     {
      "player_id": "35539",
@@ -391,7 +391,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 7,
-     "notes": "Output of 25.9 points per game has outpaced 16.7 expected usage, with underdog script supporting pass volume."
+     "notes": "Scored 25.9 points per game recently on 16.7 points of usage, outpacing his volume ahead of a pass-friendly underdog script."
     },
     {
      "player_id": "6227935",
@@ -440,7 +440,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 8,
-     "notes": "As a division favorite with a 26.0 implied total, his passing game gets plenty of scoring-drive equity."
+     "notes": "Quarterbacks an offense carrying a 26-point implied total in a division game, giving him steady touchdown upside."
     },
     {
      "player_id": "6228291",
@@ -489,7 +489,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 9,
-     "notes": "Pass volume has climbed to 31.0 attempts per game recently, up from his 25.3 season average."
+     "notes": "Pass attempts climbed to 31.0 per game recently, up from a 25.3 season average, raising his passing volume floor."
     }
    ]
   },
@@ -557,7 +557,7 @@
      ],
      "num_experts": 4,
      "rank": 1,
-     "notes": "Carry share is up to 57% with 53% of goal-line rushes, and he draws a Dallas run defense in a positive script."
+     "notes": "Handles 53% of inside-the-10 carries recently and projects for heavy neutral-script volume against Dallas's weak run defense."
     },
     {
      "player_id": "4773613",
@@ -626,7 +626,7 @@
      ],
      "num_experts": 6,
      "rank": 2,
-     "notes": "With Bucky Irving out, he steps into lead-back carries as a home favorite against a Saints defense allowing 17 rush TDS."
+     "notes": "With Bucky Irving out, gets a starter's workload at backup pricing against a Saints defense allowing 134 rush yards a game."
     },
     {
      "player_id": "2862163",
@@ -675,7 +675,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 3,
-     "notes": "Owns 86% of Carolina's goal-line carries recently, though his 30.7-point pace has outrun his underlying usage."
+     "notes": "Dominates goal-line work with 86% of carries inside the 10 recently, fueling strong touchdown equity in a high-total spot."
     },
     {
      "player_id": "982431",
@@ -731,7 +731,7 @@
      ],
      "num_experts": 1,
      "rank": 4,
-     "notes": "Snap share jumped to 90% with usage lagging his 18.5 expected points against an Indy defense allowing heavy rush yards."
+     "notes": "Snap share hit 90% recently and production has lagged usage ahead of a matchup allowing 130 rushing yards per game."
     },
     {
      "player_id": "973101",
@@ -789,7 +789,7 @@
      ],
      "num_experts": 0,
      "rank": 5,
-     "notes": "Handles 58% of the goal-line carries as a 13.5-point home favorite, setting up a heavy rushing script."
+     "notes": "Handles 58% of carries inside the 10 recently and gets positive rushing script for an offense favored by double digits."
     },
     {
      "player_id": "1844485",
@@ -846,7 +846,7 @@
      ],
      "num_experts": 2,
      "rank": 6,
-     "notes": "Coming off 35 touches last week and holds 62% of the goal-line carries in a division matchup."
+     "notes": "Fresh off 35 touches last week while commanding 62% of the team's carries near the goal line in a division game."
     },
     {
      "player_id": "6228431",
@@ -895,7 +895,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 7,
-     "notes": "Snap share has dipped to 50%, but positive script helps against an Arizona defense allowing the 2nd-most RB rush yards."
+     "notes": "Snap share dipped to 50% recently, though he faces an Arizona defense allowing the 2nd-most RB rushing yards lately."
     },
     {
      "player_id": "2862245",
@@ -944,7 +944,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 8,
-     "notes": "Holds 100% of the goal-line carries, though he draws a Rams front allowing the 3rd-fewest RB rushing yards."
+     "notes": "Owns 100% of carries inside the 10 recently, giving him touchdown equity even in a tough rushing matchup."
     },
     {
      "player_id": "12283371",
@@ -993,7 +993,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 9,
-     "notes": "Owns 64% of the goal-line carries as a favorite against a Raiders defense allowing the most RB rushing yards."
+     "notes": "Handles 64% of carries inside the 10 recently and draws a Raiders defense allowing the most RB rushing yards this season."
     },
     {
      "player_id": "35530",
@@ -1042,7 +1042,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 10,
-     "notes": "Controls 82% of the goal-line carries in a tight division matchup, though Pittsburgh allows heavy RB targets."
+     "notes": "Commands 82% of carries inside the 10 recently and faces a Pittsburgh defense allowing the most RB targets this season."
     }
    ]
   },
@@ -1110,7 +1110,7 @@
      ],
      "num_experts": 4,
      "rank": 1,
-     "notes": "Target share is up to 34% with production lagging usage, and Carolina has allowed the most WR yards recently."
+     "notes": "Target share climbed to 34% recently as scoring lagged volume against a Carolina defense allowing the most WR receiving yards."
     },
     {
      "player_id": "12275072",
@@ -1168,7 +1168,7 @@
      ],
      "num_experts": 3,
      "rank": 2,
-     "notes": "Has topped 100 receiving yards in three straight games while outproducing his underlying target volume."
+     "notes": "Posted three straight 100-yard games and projects well above his salary tier, though recent scoring has outpaced his usage."
     },
     {
      "player_id": "8228750",
@@ -1230,7 +1230,7 @@
      ],
      "num_experts": 3,
      "rank": 3,
-     "notes": "With Puka Nacua and Davante Adams out, his 20% target share meets a Dallas defense allowing the 3rd-most WR yards."
+     "notes": "Target share jumped to 20% with Puka Nacua and Davante Adams out against a Dallas defense allowing the 3rd-most WR yards."
     },
     {
      "player_id": "6227778",
@@ -1286,7 +1286,7 @@
      ],
      "num_experts": 1,
      "rank": 4,
-     "notes": "Drew 28 targets over the last four games and sees a narrower target tree with Darren Waller doubtful, despite fewer routes."
+     "notes": "Drew 28 targets recently and gains a narrower target tree with Darren Waller doubtful, offsetting a 58% route rate."
     },
     {
      "player_id": "1844578",
@@ -1342,7 +1342,7 @@
      ],
      "num_experts": 1,
      "rank": 5,
-     "notes": "Commands a 31% target per route rate against man coverage, which the Rams run frequently despite limiting WR volume."
+     "notes": "Averages 3.25 yards per route with a 31% target rate against man coverage, a scheme the Rams rely on heavily."
     },
     {
      "player_id": "8217102",
@@ -1408,7 +1408,7 @@
      ],
      "num_experts": 3,
      "rank": 6,
-     "notes": "With Tucker Kraft out, he and Christian Watson funnel the targets against a Miami pass-funnel defense."
+     "notes": "With Tucker Kraft out, Miami's pass-funnel defense and Green Bay's weak run game funnel looks to the NFL's 7th-leading receiver."
     },
     {
      "player_id": "4687538",
@@ -1457,7 +1457,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 7,
-     "notes": "Snap share climbed to 84% against a Pittsburgh secondary allowing the 2nd-most wide receiver targets recently."
+     "notes": "Snap share climbed to 84% recently against a Pittsburgh defense allowing the 2nd-most WR targets over the last month."
     },
     {
      "player_id": "3491660",
@@ -1506,7 +1506,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 8,
-     "notes": "Commands 33% of the red-zone targets recently, and his 14.8 expected points have outrun his box-score output."
+     "notes": "Commands 33% of Jets red-zone targets recently while scoring has lagged his 14.8-point per game usage."
     },
     {
      "player_id": "2861874",
@@ -1555,7 +1555,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 9,
-     "notes": "Projects slightly behind his positional price tag while operating as a primary target for a division favorite."
+     "notes": "Projects as a midrange receiver option in a division game for a Houston offense carrying a 22-point implied total."
     },
     {
      "player_id": "3491429",
@@ -1604,7 +1604,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 10,
-     "notes": "Air-yards share jumped to 49% on a 31% target share recently, offsetting a Rams defense limiting WR targets."
+     "notes": "Air-yards share jumped to 49% with a 31% target share recently, helping offset a tough Rams pass defense."
     }
    ]
   },
@@ -1665,7 +1665,7 @@
      ],
      "num_experts": 1,
      "rank": 1,
-     "notes": "Route rate has dipped to 68% recently, yet he still paces a thin tight end pool in expected volume."
+     "notes": "Separates on a thin tight end slate as the clear positional leader, despite route participation dipping to 68% recently."
     },
     {
      "player_id": "2862165",
@@ -1721,7 +1721,7 @@
      ],
      "num_experts": 1,
      "rank": 2,
-     "notes": "With Darren Waller doubtful, his 83% snap share faces a Cincinnati defense allowing the most TE receiving yards."
+     "notes": "Snap share hit 83% and Darren Waller is doubtful against a Bengals defense allowing a league-high 73.5 TE yards per game."
     },
     {
      "player_id": "8217153",
@@ -1777,7 +1777,7 @@
      ],
      "num_experts": 1,
      "rank": 3,
-     "notes": "Leads Indianapolis in recent targets as Anthony Richardson's first read, with production lagging his 9.3 expected points."
+     "notes": "Anthony Richardson's top target recently while scoring has lagged usage against a Titans defense allowing 6 TE touchdowns."
     },
     {
      "player_id": "3491778",
@@ -1826,7 +1826,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 4,
-     "notes": "Projects near his positional price tag as part of a Washington passing attack implied for 24.5 points as home favorites."
+     "notes": "Part of a Washington offense carrying a 24.5 implied total as a favorite, giving him modest red-zone touchdown equity."
     },
     {
      "player_id": "8222999",
@@ -1875,7 +1875,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 5,
-     "notes": "Projects right at his positional price tag, needing trailing passing volume to offset Cleveland's low 19.2 implied total."
+     "notes": "Projects as a high-end tight end option whose underdog game script should keep Cleveland throwing late."
     },
     {
      "player_id": "6228166",
@@ -1931,7 +1931,7 @@
      ],
      "num_experts": 1,
      "rank": 6,
-     "notes": "Commands 31% of recent red-zone targets and is slated for more snaps this week despite a tough Denver TE matchup."
+     "notes": "Expected to play more snaps after a 64% snap share recently while still commanding 31% of the team's red-zone targets."
     },
     {
      "player_id": "8229047",
@@ -1987,7 +1987,7 @@
      ],
      "num_experts": 1,
      "rank": 7,
-     "notes": "Earned a 25% target share last week and offers growing route volume behind thin WR depth at a depressed price."
+     "notes": "Coming off 10 targets and a 25% target share as a growing secondary pass catcher behind Carnell Tate at cheap pricing."
     },
     {
      "player_id": "2862126",
@@ -2043,7 +2043,7 @@
      ],
      "num_experts": 1,
      "rank": 8,
-     "notes": "Snap share jumped to 78% with usage outrunning his box score against a Washington defense allowing the 2nd-most TE yards."
+     "notes": "Snap share climbed to 78% with scoring lagging usage, facing a Washington defense allowing the 2nd-most TE yards this season."
     },
     {
      "player_id": "3491355",
@@ -2092,7 +2092,7 @@
      "expert_blurbs": [],
      "num_experts": 0,
      "rank": 9,
-     "notes": "Route rate has dipped to 65% recently, though he still commands 29% of New York's red-zone targets."
+     "notes": "Commands 29% of New York's red-zone targets recently, helping offset a dip in route participation to 65%."
     }
    ]
   },
