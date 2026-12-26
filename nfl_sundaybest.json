@@ -1,6 +1,6 @@
 {
  "title": "NFL Sunday Best",
- "updated": "2026-12-25T20:02",
+ "updated": "2026-12-25T20:35",
  "slate_ids": {
   "draftkings": "158577",
   "fanduel": "138330"
@@ -26,10 +26,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -73,7 +74,6 @@
       }
      ],
      "num_experts": 3,
-     "rank": 1,
      "notes": "At home off a loss, Cousins draws a weak Washington pass defense that boosts his passing efficiency."
     },
     {
@@ -84,10 +84,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -124,7 +125,6 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "rank": 2,
      "notes": "Cincinnati carries a 31.0 implied total in a 53.5-total game, setting up high pass volume and touchdown upside."
     },
     {
@@ -135,10 +135,11 @@
      "team": "IND",
      "opp": "CIN",
      "schedule_id": "215500",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -180,7 +181,6 @@
       }
      ],
      "num_experts": 1,
-     "rank": 3,
      "notes": "Pass attempts rose to 22.5 per game recently, and Cincinnati has yielded 40+ rushing yards to multiple QBs."
     },
     {
@@ -191,10 +191,11 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -229,8 +230,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 4,
-     "notes": "Pass attempts dropped to 18.2 over the last four from 26.8 on the season, trailing his high salary rank."
+     "notes": "Pass attempts dropped to 18.2 over the last 4 from 26.8 on the season, trailing his high salary rank."
     }
    ]
   },
@@ -245,10 +245,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -292,7 +293,6 @@
       }
      ],
      "num_experts": 3,
-     "rank": 1,
      "notes": "Handles 56% of carries inside the 10 and offers tournament leverage if Chase Brown's practice limits curb his workload."
     },
     {
@@ -303,10 +303,11 @@
      "team": "IND",
      "opp": "CIN",
      "schedule_id": "215500",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -341,8 +342,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 2,
-     "notes": "Controls 57% of Indianapolis carries inside the 10 over the last four games in a high-scoring road environment."
+     "notes": "Controls 57% of Indianapolis carries inside the 10 over the last 4 games in a high-scoring road environment."
     },
     {
      "player_id": "36871",
@@ -352,10 +352,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -390,7 +391,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
      "notes": "Minnesota enters as a 7-point home favorite with a 24.8 implied total, pointing to a positive rushing script."
     },
     {
@@ -401,10 +401,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 5,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -441,8 +442,7 @@
      ],
      "expert_blurbs": [],
      "num_experts": 1,
-     "rank": 4,
-     "notes": "Targets dipped to 3.8 per game over the last four against an Indy defense allowing the 2nd-fewest RB targets."
+     "notes": "Targets dipped to 3.8 per game over the last 4 against an Indy defense allowing the 2nd-fewest RB targets."
     },
     {
      "player_id": "8229072",
@@ -452,10 +452,11 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -497,8 +498,7 @@
       }
      ],
      "num_experts": 1,
-     "rank": 5,
-     "notes": "Commands 88% of Washington's carries inside the 10 over the last four, though Minnesota limits RB receiving."
+     "notes": "Commands 88% of Washington's carries inside the 10 over the last 4, though Minnesota limits RB receiving."
     },
     {
      "player_id": "12283466",
@@ -508,10 +508,11 @@
      "team": "IND",
      "opp": "CIN",
      "schedule_id": "215500",
+     "rank": 6,
      "dk_rank": 6,
      "fd_rank": 6,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -546,7 +547,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 6,
      "notes": "Projects behind Indianapolis's primary backs in a 53.5-total game where trailing script could limit early-down carries."
     },
     {
@@ -557,10 +557,11 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 7,
      "dk_rank": 7,
      "fd_rank": 7,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -602,7 +603,6 @@
       }
      ],
      "num_experts": 1,
-     "rank": 7,
      "notes": "Has led Washington's backfield in targets since Week 9 and fits a pass-heavy script against Minnesota's stout run front."
     },
     {
@@ -613,10 +613,11 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 8,
      "dk_rank": 8,
      "fd_rank": 8,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -651,8 +652,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 8,
-     "notes": "Snap share dropped to 21% and carry share to 8% over the last four, leaving minimal volume against a tough RB pass defense."
+     "notes": "Snap share dropped to 21% and carry share to 8% over the last 4, leaving minimal volume against a tough RB pass defense."
     }
    ]
   },
@@ -667,10 +667,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": true,
@@ -709,8 +710,7 @@
      ],
      "expert_blurbs": [],
      "num_experts": 3,
-     "rank": 1,
-     "notes": "Usage was worth 22.8 PPR points per game over the last four while scoring lagged, backed by a 40% target share."
+     "notes": "Usage was worth 22.8 PPR points per game over the last 4 while scoring lagged, backed by a 40% target share."
     },
     {
      "player_id": "1844306",
@@ -720,10 +720,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -761,8 +762,7 @@
      ],
      "expert_blurbs": [],
      "num_experts": 2,
-     "rank": 2,
-     "notes": "Target share climbed to 38% and air-yards share to 49% over the last four games, plus heavy red-zone usage."
+     "notes": "Target share climbed to 38% and air-yards share to 49% over the last 4 games, plus heavy red-zone usage."
     },
     {
      "player_id": "4687982",
@@ -772,10 +772,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -810,8 +811,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
-     "notes": "Route participation fell to 64% and air-yards share to 16% over the last four games, sharply trailing his season rates."
+     "notes": "Route participation fell to 64% and air-yards share to 16% over the last 4 games, sharply trailing his season rates."
     },
     {
      "player_id": "21625",
@@ -821,10 +821,11 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -859,7 +860,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 4,
      "notes": "Has drawn 25% of Washington's red-zone targets over the last four games as an underdog facing potential pass-heavy script."
     },
     {
@@ -870,10 +870,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 5,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -920,7 +921,6 @@
       }
      ],
      "num_experts": 2,
-     "rank": 5,
      "notes": "Target share dipped to 15%, but Indianapolis ranks last in DVOA vs. No. 2 WRs and plays man coverage that suits him."
     },
     {
@@ -931,16 +931,17 @@
      "team": "IND",
      "opp": "CIN",
      "schedule_id": "215500",
+     "rank": 6,
      "dk_rank": 6,
      "fd_rank": null,
-     "dk_slot": "GPP",
+     "dk_slot": null,
      "fd_slot": null,
      "slot": "GPP",
-     "site_only": "DK",
+     "site_only": null,
      "core_dk": false,
      "core_fd": false,
      "saver_dk": true,
-     "saver_fd": false,
+     "saver_fd": true,
      "injury": null,
      "dk": {
       "salary": 3400,
@@ -976,8 +977,7 @@
       }
      ],
      "num_experts": 1,
-     "rank": 6,
-     "notes": "Snap share surged to 64% and target share to 15% over the last four games, boosting his role above his salary tier."
+     "notes": "Snap share surged to 64% and target share to 15% over the last 4 games, boosting his role above his salary tier."
     },
     {
      "player_id": "1849783",
@@ -987,15 +987,16 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 7,
      "dk_rank": null,
      "fd_rank": 7,
      "dk_slot": null,
-     "fd_slot": "GPP",
+     "fd_slot": null,
      "slot": "GPP",
-     "site_only": "FD",
+     "site_only": null,
      "core_dk": false,
      "core_fd": false,
-     "saver_dk": false,
+     "saver_dk": true,
      "saver_fd": true,
      "injury": null,
      "dk": {
@@ -1025,7 +1026,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 7,
      "notes": "Projected well above his salary rank as a cheap punt option in an underdog passing script."
     },
     {
@@ -1036,10 +1036,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 8,
      "dk_rank": 7,
      "fd_rank": 6,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1081,7 +1082,6 @@
       }
      ],
      "num_experts": 1,
-     "rank": 8,
      "notes": "Steps in as Minnesota's primary slot WR against a Washington defense allowing the 3rd-most fantasy points to the slot."
     },
     {
@@ -1092,10 +1092,11 @@
      "team": "IND",
      "opp": "CIN",
      "schedule_id": "215500",
+     "rank": 9,
      "dk_rank": 8,
      "fd_rank": 8,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1130,8 +1131,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 9,
-     "notes": "Snap share rose to 42% and he commands 31% of Indianapolis's red-zone targets over the last four games."
+     "notes": "Snap share rose to 42%, and he commands 31% of Indianapolis's red-zone targets over the last 4 games."
     }
    ]
   },
@@ -1146,10 +1146,11 @@
      "team": "IND",
      "opp": "CIN",
      "schedule_id": "215500",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": true,
@@ -1193,8 +1194,7 @@
       }
      ],
      "num_experts": 3,
-     "rank": 1,
-     "notes": "Led or ranked second in targets under Richardson, and Cincinnati allows the most TE receiving yards."
+     "notes": "Led or ranked 2nd in targets under Richardson, and Cincinnati allows the most TE receiving yards."
     },
     {
      "player_id": "972605",
@@ -1204,10 +1204,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1242,7 +1243,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 2,
      "notes": "Draws 26% of Minnesota's red-zone targets against a Washington defense allowing the 2nd-most TE targets and yards."
     },
     {
@@ -1253,10 +1253,11 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1291,8 +1292,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
-     "notes": "Ranks third at tight end in projection and salary, with trailing game script potentially boosting his target volume."
+     "notes": "Ranks 3rd at tight end in projection and salary, with trailing game script potentially boosting his target volume."
     },
     {
      "player_id": "328364",
@@ -1302,10 +1302,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 4,
      "dk_rank": 4,
      "fd_rank": 5,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1340,8 +1341,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 4,
-     "notes": "Route participation dropped to 29% and snap share to 33% over the last four games, limiting his pass-game floor."
+     "notes": "Route participation dropped to 29% and snap share to 33% over the last 4 games, limiting his pass-game floor."
     },
     {
      "player_id": "12283292",
@@ -1351,10 +1351,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 5,
      "dk_rank": 5,
      "fd_rank": 4,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1389,8 +1390,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 5,
-     "notes": "Projects as a top-five TE despite a TE8 Price tag, offering red-zone target equity in a high-total Bengals offense."
+     "notes": "Projects as a top-5 TE despite a TE8 Price tag, offering red-zone target equity in a high-total Bengals offense."
     },
     {
      "player_id": "981992",
@@ -1400,10 +1400,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 6,
      "dk_rank": 6,
      "fd_rank": 6,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1438,8 +1439,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 6,
-     "notes": "Route participation fell to 18% over the last four games from 31% on the season, capping his receiving upside."
+     "notes": "Route participation fell to 18% over the last 4 games from 31% on the season, capping his receiving upside."
     },
     {
      "player_id": "8274772",
@@ -1449,10 +1449,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 7,
      "dk_rank": 7,
      "fd_rank": 7,
-     "dk_slot": "GPP",
-     "fd_slot": "GPP",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "GPP",
      "site_only": null,
      "core_dk": false,
@@ -1487,7 +1488,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 7,
      "notes": "Faces a Washington defense allowing the 2nd-most targets and receiving yards to tight ends."
     },
     {
@@ -1498,15 +1498,16 @@
      "team": "IND",
      "opp": "CIN",
      "schedule_id": "215500",
+     "rank": 8,
      "dk_rank": null,
      "fd_rank": 8,
      "dk_slot": null,
-     "fd_slot": "GPP",
+     "fd_slot": null,
      "slot": "GPP",
-     "site_only": "FD",
+     "site_only": null,
      "core_dk": false,
      "core_fd": false,
-     "saver_dk": false,
+     "saver_dk": true,
      "saver_fd": true,
      "injury": null,
      "dk": {
@@ -1536,7 +1537,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 8,
      "notes": "Draws a Cincinnati defense that has allowed the most receiving yards to tight ends this season."
     },
     {
@@ -1547,16 +1547,17 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 9,
      "dk_rank": 8,
      "fd_rank": null,
-     "dk_slot": "GPP",
+     "dk_slot": null,
      "fd_slot": null,
      "slot": "GPP",
-     "site_only": "DK",
+     "site_only": null,
      "core_dk": false,
      "core_fd": false,
      "saver_dk": true,
-     "saver_fd": false,
+     "saver_fd": true,
      "injury": null,
      "dk": {
       "salary": 2800,
@@ -1585,8 +1586,7 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 9,
-     "notes": "Carries a mid-tier tight-end salary despite ranking eighth in position projection for a low-total offense."
+     "notes": "Carries a mid-tier tight-end salary despite ranking 8th in position projection for a low-total offense."
     }
    ]
   },
@@ -1601,10 +1601,11 @@
      "team": "MIN",
      "opp": "WAS",
      "schedule_id": "215501",
+     "rank": 1,
      "dk_rank": 1,
      "fd_rank": 1,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1639,7 +1640,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 1,
      "notes": "Defense Ranked by Projections and Ownership"
     },
     {
@@ -1650,10 +1650,11 @@
      "team": "CIN",
      "opp": "IND",
      "schedule_id": "215500",
+     "rank": 2,
      "dk_rank": 2,
      "fd_rank": 2,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1688,7 +1689,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 2,
      "notes": "Defense Ranked by Projections and Ownership"
     },
     {
@@ -1699,10 +1699,11 @@
      "team": "WAS",
      "opp": "MIN",
      "schedule_id": "215501",
+     "rank": 3,
      "dk_rank": 3,
      "fd_rank": 3,
-     "dk_slot": "CASH",
-     "fd_slot": "CASH",
+     "dk_slot": null,
+     "fd_slot": null,
      "slot": "CASH",
      "site_only": null,
      "core_dk": false,
@@ -1737,7 +1738,6 @@
      "experts": [],
      "expert_blurbs": [],
      "num_experts": 0,
-     "rank": 3,
      "notes": "Defense Ranked by Projections and Ownership"
     }
    ]
